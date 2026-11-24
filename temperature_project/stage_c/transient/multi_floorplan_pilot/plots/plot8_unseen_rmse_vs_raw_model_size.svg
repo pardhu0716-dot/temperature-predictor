@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" style="background:#0f172a;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+<text x="480.0" y="36" text-anchor="middle" fill="#f8fafc" font-size="21" font-weight="700">Plot 8 — Unseen RMSE vs. Raw float64 Model Size (576 B One-Speed vs. 704 B Two-Speed)</text>
+<text x="480.0" y="62" text-anchor="middle" fill="#94a3b8" font-size="13">+128 Bytes (+22.2% Storage) Yields 3.6×–4.5× Lower Unseen RMSE Across All Three Floorplan Geometries</text>
+<rect x="85.0" y="105.0" width="820.0" height="310.0" fill="#1e293b" stroke="#334155" stroke-width="1.2" rx="6"/>
+<line x1="85.0" y1="415.0" x2="905.0" y2="415.0" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="419.0" text-anchor="end" fill="#94a3b8" font-size="11">0°C</text>
+<line x1="85.0" y1="380.6" x2="905.0" y2="380.6" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="384.6" text-anchor="end" fill="#94a3b8" font-size="11">1°C</text>
+<line x1="85.0" y1="346.1" x2="905.0" y2="346.1" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="350.1" text-anchor="end" fill="#94a3b8" font-size="11">2°C</text>
+<line x1="85.0" y1="311.7" x2="905.0" y2="311.7" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="315.7" text-anchor="end" fill="#94a3b8" font-size="11">3°C</text>
+<line x1="85.0" y1="277.2" x2="905.0" y2="277.2" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="281.2" text-anchor="end" fill="#94a3b8" font-size="11">4°C</text>
+<line x1="85.0" y1="242.8" x2="905.0" y2="242.8" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="246.8" text-anchor="end" fill="#94a3b8" font-size="11">5°C</text>
+<line x1="85.0" y1="208.3" x2="905.0" y2="208.3" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="212.3" text-anchor="end" fill="#94a3b8" font-size="11">6°C</text>
+<line x1="85.0" y1="173.9" x2="905.0" y2="173.9" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="177.9" text-anchor="end" fill="#94a3b8" font-size="11">7°C</text>
+<line x1="85.0" y1="139.4" x2="905.0" y2="139.4" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="143.4" text-anchor="end" fill="#94a3b8" font-size="11">8°C</text>
+<line x1="85.0" y1="105.0" x2="905.0" y2="105.0" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
+<text x="77.0" y="109.0" text-anchor="end" fill="#94a3b8" font-size="11">9°C</text>
+<line x1="307.6" y1="105.0" x2="307.6" y2="415.0" stroke="#475569" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="307.6" y="437.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">576 B</text>
+<line x1="682.4" y1="105.0" x2="682.4" y2="415.0" stroke="#475569" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="682.4" y="437.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">704 B</text>
+<line x1="307.6" y1="145.1" x2="682.4" y2="356.2" stroke="#38bdf8" stroke-width="2.5"/>
+<circle cx="307.6" cy="145.1" r="6" fill="#38bdf8" stroke="#f8fafc"/>
+<circle cx="682.4" cy="356.2" r="6" fill="#38bdf8" stroke="#f8fafc"/>
+<text x="295.6" y="149.1" text-anchor="end" fill="#38bdf8" font-size="11.5" font-weight="700">Style_2/fp_003: 7.84°C</text>
+<text x="694.4" y="360.2" text-anchor="start" fill="#38bdf8" font-size="11.5" font-weight="700">Style_2/fp_003: 1.71°C</text>
+<line x1="307.6" y1="212.1" x2="682.4" y2="363.0" stroke="#a855f7" stroke-width="2.5"/>
+<circle cx="307.6" cy="212.1" r="6" fill="#a855f7" stroke="#f8fafc"/>
+<circle cx="682.4" cy="363.0" r="6" fill="#a855f7" stroke="#f8fafc"/>
+<text x="295.6" y="216.1" text-anchor="end" fill="#a855f7" font-size="11.5" font-weight="700">Style_3/fp_001: 5.89°C</text>
+<text x="694.4" y="367.0" text-anchor="start" fill="#a855f7" font-size="11.5" font-weight="700">Style_3/fp_001: 1.51°C</text>
+<line x1="307.6" y1="222.9" x2="682.4" y2="359.7" stroke="#f59e0b" stroke-width="2.5"/>
+<circle cx="307.6" cy="222.9" r="6" fill="#f59e0b" stroke="#f8fafc"/>
+<circle cx="682.4" cy="359.7" r="6" fill="#f59e0b" stroke="#f8fafc"/>
+<text x="295.6" y="226.9" text-anchor="end" fill="#f59e0b" font-size="11.5" font-weight="700">Style_4/fp_007: 5.58°C</text>
+<text x="694.4" y="363.7" text-anchor="start" fill="#f59e0b" font-size="11.5" font-weight="700">Style_4/fp_007: 1.61°C</text>
+</svg>

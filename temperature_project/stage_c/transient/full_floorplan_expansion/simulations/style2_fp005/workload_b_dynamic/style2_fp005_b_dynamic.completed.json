@@ -1,0 +1,30 @@
+{
+  "batch": "batch1",
+  "full_name": "Style_2/fp_005",
+  "tag": "style2_fp005",
+  "workload": "B_dynamic",
+  "run_dir": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/simulations/style2_fp005/workload_b_dynamic",
+  "command": "/home/pardhu/HotSpot/hotspot -c hotspot.config -f fp_005_layer_0.flp -p style2_fp005_b_dynamic.ptrace -grid_layer_file fp_005.lcf -model_type grid -init_temp 318.15 -sampling_intvl 0.01 -o style2_fp005_b_dynamic.ttrace -steady_file style2_fp005_b_dynamic_time_averaged.steady",
+  "exit_code": 0,
+  "runtime_seconds": 731.5657,
+  "num_active_cores": 8,
+  "num_passive_blocks": 1,
+  "total_blocks": 9,
+  "output_rows": 200,
+  "output_active_cols": 8,
+  "min_temp_c": 50.68,
+  "max_temp_c": 72.34,
+  "min_temp_k": 323.83,
+  "max_temp_k": 345.49,
+  "ttrace_path": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/simulations/style2_fp005/workload_b_dynamic/style2_fp005_b_dynamic.ttrace",
+  "ttrace_sha256": "2e5a4fcf8623917f904bbecd419c2762dc3519d8fd99f3093cf1bbd25bdcb978",
+  "steady_path": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/simulations/style2_fp005/workload_b_dynamic/style2_fp005_b_dynamic_time_averaged.steady",
+  "input_hashes": {
+    "ptrace_sha256": "d86a39d91ce0dce35bf47d96c12032354565eeea13e327ff06383ec9f54ed02b",
+    "fp_005_layer_0.flp_sha256": "f650bc8937bd960603f9eb4175e463bf25763f1d8a690d8296b2bdc7ab5dffd8",
+    "fp_005_tim.flp_sha256": "9a785c2c1c4f1196ed58d5f368399f2d56c627890a352fc56aa77dd990f1c104",
+    "fp_005.lcf_sha256": "db14645a7f43b482b7a3ab21ca191892f5fe303fe7d0e4249df1eb2481fcf37d",
+    "hotspot.config_sha256": "366a046502053f3846d7cbc462d8939485ec905bbeb52b929200cd8656edf940"
+  },
+  "recovered_without_rerun": false
+}

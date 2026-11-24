@@ -1,0 +1,7 @@
+architecture,case_id,c01d_mse_c2,c01d_rmse_c,c01d_mae_c,c01d_max_error_c,max_error_core,max_error_step_1based,max_error_time_s,c01c_rmse_c,c01c_mae_c,c01c_max_error_c,inference_200steps_median_us,per_step_median_us,transient_params_count,transient_raw_float64_bytes,total_params_with_R,total_raw_float64_bytes_with_R
+one_speed,Case1_A_then_B,51.381397,7.168082,5.787352,18.694983,Core_6_L0,13,0.13,6.958250,5.656146,19.926072,183.2300,0.9162,8,64,72,576
+one_speed,Case2_B_then_A,52.577745,7.251051,5.807631,18.941888,Core_6_L0,13,0.13,6.992047,5.679959,20.056402,188.8330,0.9442,8,64,72,576
+one_speed,Case3_Joint_AB,51.682325,7.189042,5.767739,18.846582,Core_6_L0,13,0.13,6.949849,5.639999,20.000067,203.3665,1.0168,8,64,72,576
+two_speed,Case1_A_then_B,3.057366,1.748532,1.426533,4.312399,Core_3_L0,3,0.03,1.660980,1.311263,4.297958,525.5990,2.6280,24,192,88,704
+two_speed,Case2_B_then_A,4.270816,2.066595,1.652685,5.583101,Core_6_L0,121,1.21,1.805573,1.377979,5.335715,492.2450,2.4612,24,192,88,704
+two_speed,Case3_Joint_AB,3.465066,1.861469,1.506068,5.055516,Core_6_L0,121,1.21,1.655794,1.282918,4.877287,512.0980,2.5605,24,192,88,704

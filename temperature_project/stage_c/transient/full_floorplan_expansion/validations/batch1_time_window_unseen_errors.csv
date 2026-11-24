@@ -1,0 +1,10 @@
+batch,full_name,window,steps_1based,one_speed_rmse_c,two_speed_rmse_c,rmse_improvement_factor
+batch1,Style_2/fp_005,early_0.00_0.10s,1..10,14.665109,2.112567,6.9418
+batch1,Style_2/fp_005,mid_0.10_1.00s,11..100,9.553548,1.740103,5.4902
+batch1,Style_2/fp_005,late_1.00_2.00s,101..200,4.474009,1.748616,2.5586
+batch1,Style_3/fp_002,early_0.00_0.10s,1..10,10.518488,2.608507,4.0324
+batch1,Style_3/fp_002,mid_0.10_1.00s,11..100,6.973117,1.838117,3.7936
+batch1,Style_3/fp_002,late_1.00_2.00s,101..200,3.379106,1.813051,1.8638
+batch1,Style_4/fp_001,early_0.00_0.10s,1..10,9.542843,2.173498,4.3905
+batch1,Style_4/fp_001,mid_0.10_1.00s,11..100,6.331574,1.629148,3.8864
+batch1,Style_4/fp_001,late_1.00_2.00s,101..200,3.217947,1.5918,2.0216

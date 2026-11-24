@@ -1,0 +1,29 @@
+{
+  "checkpoint": "Checkpoint 3 - Calibration (Training A+B Only)",
+  "floorplans": {
+    "Style_2/fp_003": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/multi_floorplan_pilot/calibrations/style2_fp003_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "f1722c6109d167401d248ea33cb121facb0a1053392baa64aa1427254b524630",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/multi_floorplan_pilot/calibrations/style2_fp003_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "8f36c05006fd29efdc464a56f41927df10407c4e94cd7515c47ea9effd5d0fdb",
+      "one_speed_train_combined_rmse_c": 8.493819541534462,
+      "two_speed_train_combined_rmse_c": 0.7432204207702002
+    },
+    "Style_3/fp_001": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/multi_floorplan_pilot/calibrations/style3_fp001_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "938aaa80396815f0ec52e02131418d045ca92f22d966abdec56a4ddd2bd4403f",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/multi_floorplan_pilot/calibrations/style3_fp001_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "6914b14f00ff249886bfb95363bc74a012786c813c9193efaaa7d44db760c3e8",
+      "one_speed_train_combined_rmse_c": 6.407167420242955,
+      "two_speed_train_combined_rmse_c": 0.629047144161565
+    },
+    "Style_4/fp_007": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/multi_floorplan_pilot/calibrations/style4_fp007_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "ff5a141dd7049b63d8f2202fbf2dc82a7f0e22890e97fcb656c17ea3e44b6180",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/multi_floorplan_pilot/calibrations/style4_fp007_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "6fcd8d3f4aa9ef9ba67b9611b30df5fc072c7f86a73d84ce9d042329efcc438b",
+      "one_speed_train_combined_rmse_c": 6.207382902126209,
+      "two_speed_train_combined_rmse_c": 0.6258881574833098
+    }
+  }
+}

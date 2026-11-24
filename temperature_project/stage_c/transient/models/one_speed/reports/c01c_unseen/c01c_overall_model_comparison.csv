@@ -1,0 +1,4 @@
+model_case,unseen_c01c_mse_c2,unseen_c01c_rmse_c,unseen_c01c_mae_c,unseen_c01c_max_error_c,max_error_core,max_error_step_1based,max_error_time_s,train_c01a_rmse_c,train_c01a_mae_c,train_c01b_rmse_c,train_c01b_mae_c,train_combined_rmse_c,inference_200steps_median_us,transient_params_count,transient_raw_float64_bytes,total_runtime_params_count,total_runtime_raw_float64_bytes
+Case1_A_then_B,48.417237,6.958250,5.656146,19.926072,Core_6_L0,5,0.05,8.270026,6.983059,7.664340,6.559170,7.972937,168.9005,8,64,72,576
+Case2_B_then_A,48.888718,6.992047,5.679959,20.056402,Core_6_L0,7,0.07,8.106029,6.744341,7.774245,6.217774,7.941870,163.1445,8,64,72,576
+Case3_Joint_AB,48.300407,6.949849,5.639999,20.000067,Core_6_L0,6,0.06,8.130826,6.808899,7.705805,6.323567,7.921167,161.7605,8,64,72,576

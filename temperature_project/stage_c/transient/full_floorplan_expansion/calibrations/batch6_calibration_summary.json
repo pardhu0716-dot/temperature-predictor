@@ -1,0 +1,37 @@
+{
+  "batch": "batch6",
+  "floorplans": {
+    "Style_4/fp_006": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp006_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "cac33e425af04aea24661e37e00ffb41bffbf76e8f7d2203d6b5930bd4a509bf",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp006_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "a090e930bf3c6dc28566be96e4c9ff4637f77ca1e30e8785f8b0929e37cfc05b",
+      "one_speed_train_combined_rmse_c": 6.012765942669925,
+      "two_speed_train_combined_rmse_c": 0.6654570394802662
+    },
+    "Style_4/fp_008": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp008_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "36bcfbb75ffc54edcf8103598778ef1aa8f7ca3ef5f43a4c5c1c7e5bdff0a945",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp008_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "59a2e7078e8c0f9aa82b9b1d9fadf48533252b5a82fa7ee60141e66c4016f83a",
+      "one_speed_train_combined_rmse_c": 6.122804967353707,
+      "two_speed_train_combined_rmse_c": 0.6605404647339521
+    },
+    "Style_4/fp_009": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp009_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "ea61e5709ccc53c08005de19a5736db519641582c8c2965a851231197d700b50",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp009_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "7974ea571c5636848d5edf3f4df3cd98d3a59e4b0a6abc67aca49759bf969296",
+      "one_speed_train_combined_rmse_c": 6.149805655025699,
+      "two_speed_train_combined_rmse_c": 0.6754045022151518
+    },
+    "Style_4/fp_010": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp010_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "53baa1af2cab6b29fab9745ca34a418b443e5995cf988c8643d48b73a0a3c1bb",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp010_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "cd3b34d560363f7584dfef81ddf69a5019c8fa8f8d3291a57b188b47c029fcf9",
+      "one_speed_train_combined_rmse_c": 6.4409499139849125,
+      "two_speed_train_combined_rmse_c": 0.7047902064399243
+    }
+  }
+}

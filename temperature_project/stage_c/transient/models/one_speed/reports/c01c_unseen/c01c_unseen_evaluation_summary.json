@@ -1,0 +1,918 @@
+{
+  "experiment_id": "C-01C",
+  "core_names": [
+    "Core_0_L0",
+    "Core_1_L0",
+    "Core_2_L0",
+    "Core_3_L0",
+    "Core_4_L0",
+    "Core_5_L0",
+    "Core_6_L0",
+    "Core_7_L0"
+  ],
+  "hotspot_ground_truth_summary": {
+    "ptrace_path": "/home/pardhu/temperature_project/stage_c/transient/simulations/c01c/c01c_unseen.ptrace",
+    "ptrace_sha256": "c963a0bc16c2a2886a3ab913feff86845ec94552ae75361b2558cea685bff96c",
+    "ttrace_path": "/home/pardhu/temperature_project/stage_c/transient/simulations/c01c/c01c_unseen.ttrace",
+    "ttrace_sha256": "a52c5144fc36dbf68fc21626f7f825ffa86fa67fde9242ace80e6ee9088c4279",
+    "init_temp_c": 45.0,
+    "overall_min_temp_c": 51.06,
+    "overall_min_core": "Core_0_L0",
+    "overall_min_step_1based": 1,
+    "overall_min_time_s": 0.01,
+    "overall_max_temp_c": 70.61000000000001,
+    "overall_max_core": "Core_6_L0",
+    "overall_max_step_1based": 135,
+    "overall_max_time_s": 1.35,
+    "per_core_temperature_range_c": {
+      "Core_0_L0": {
+        "step1_0.01s_c": 51.06,
+        "min_c": 51.06,
+        "min_step_1based": 1,
+        "max_c": 58.52000000000004,
+        "max_step_1based": 120,
+        "final_2.00s_c": 58.52000000000004,
+        "time_averaged_steady_c": 128.94
+      },
+      "Core_1_L0": {
+        "step1_0.01s_c": 54.129999999999995,
+        "min_c": 53.19,
+        "min_step_1based": 23,
+        "max_c": 59.30000000000001,
+        "max_step_1based": 140,
+        "final_2.00s_c": 57.68000000000001,
+        "time_averaged_steady_c": 129.39000000000004
+      },
+      "Core_2_L0": {
+        "step1_0.01s_c": 55.98000000000002,
+        "min_c": 55.98000000000002,
+        "min_step_1based": 1,
+        "max_c": 65.35000000000002,
+        "max_step_1based": 120,
+        "final_2.00s_c": 64.72000000000003,
+        "time_averaged_steady_c": 134.57000000000005
+      },
+      "Core_3_L0": {
+        "step1_0.01s_c": 61.879999999999995,
+        "min_c": 58.55000000000001,
+        "min_step_1based": 16,
+        "max_c": 67.28000000000003,
+        "max_step_1based": 160,
+        "final_2.00s_c": 64.49000000000001,
+        "time_averaged_steady_c": 136.3
+      },
+      "Core_4_L0": {
+        "step1_0.01s_c": 56.83000000000004,
+        "min_c": 56.83000000000004,
+        "min_step_1based": 1,
+        "max_c": 66.34000000000003,
+        "max_step_1based": 125,
+        "final_2.00s_c": 61.75,
+        "time_averaged_steady_c": 134.58000000000004
+      },
+      "Core_5_L0": {
+        "step1_0.01s_c": 59.73000000000002,
+        "min_c": 59.370000000000005,
+        "min_step_1based": 101,
+        "max_c": 66.89000000000004,
+        "max_step_1based": 140,
+        "final_2.00s_c": 63.27000000000004,
+        "time_averaged_steady_c": 136.06
+      },
+      "Core_6_L0": {
+        "step1_0.01s_c": 64.51000000000005,
+        "min_c": 60.34000000000003,
+        "min_step_1based": 16,
+        "max_c": 70.61000000000001,
+        "max_step_1based": 135,
+        "final_2.00s_c": 63.700000000000045,
+        "time_averaged_steady_c": 137.36
+      },
+      "Core_7_L0": {
+        "step1_0.01s_c": 57.620000000000005,
+        "min_c": 57.620000000000005,
+        "min_step_1based": 1,
+        "max_c": 68.63,
+        "max_step_1based": 125,
+        "final_2.00s_c": 65.92000000000002,
+        "time_averaged_steady_c": 135.8
+      }
+    }
+  },
+  "storage_metrics": {
+    "transient_only_parameters_count": 8,
+    "transient_only_raw_float64_bytes": 64,
+    "transient_csv_bytes_case1": 316,
+    "transient_csv_bytes_case2": 316,
+    "transient_csv_bytes_case3": 316,
+    "transient_json_bytes_case1": 5925,
+    "transient_json_bytes_case2": 5919,
+    "transient_json_bytes_case3": 5241,
+    "stage_a_resistance_parameters_count": 64,
+    "stage_a_resistance_raw_float64_bytes": 512,
+    "stage_a_resistance_csv_bytes": 771,
+    "combined_runtime_parameters_count": 72,
+    "combined_runtime_raw_float64_bytes": 576,
+    "combined_csv_bytes": 1087
+  },
+  "ranking_on_unseen_c01c": {
+    "by_rmse_and_mse": [
+      "Case3_Joint_AB",
+      "Case1_A_then_B",
+      "Case2_B_then_A"
+    ],
+    "by_mae": [
+      "Case3_Joint_AB",
+      "Case1_A_then_B",
+      "Case2_B_then_A"
+    ]
+  },
+  "models": {
+    "Case1_A_then_B": {
+      "parameter_file": "/home/pardhu/temperature_project/stage_c/transient/models/one_speed/parameters/case1_final_A_then_B.json",
+      "parameter_sha256": "6c61427e7fc1e27df9853a4ec7779d2b696d1a01e05fda5ddaed1079ee503791",
+      "tau_seconds": [
+        8.787856754448027,
+        8.750712039299522,
+        5.795243989554635,
+        5.312731027203302,
+        5.770074000961855,
+        5.469840170959003,
+        5.0160574692861175,
+        5.471278653684811
+      ],
+      "alpha": [
+        0.001137286686318087,
+        0.0011421114430761215,
+        0.001724064977071803,
+        0.0018805007246826817,
+        0.0017315791100737912,
+        0.0018265368312129207,
+        0.001991611677907195,
+        0.0018260570455074226
+      ],
+      "unseen_c01c_metrics": {
+        "mse_loss_c2": 48.417237129341196,
+        "rmse_c": 6.958249573660117,
+        "mae_c": 5.65614633080666,
+        "max_error_c": 19.926072176436143,
+        "per_core_rmse_c": [
+          4.117752339347635,
+          4.695878240824984,
+          6.2993889958878855,
+          7.650416189140551,
+          7.149904813921703,
+          8.007621918401549,
+          9.043955459437315,
+          7.285828208021662
+        ],
+        "per_core_mae_c": [
+          3.4448525966517627,
+          4.15079306381771,
+          5.414301318884286,
+          6.015721529407051,
+          5.9057388871619025,
+          6.386101729212551,
+          7.808649408988461,
+          6.123012112329552
+        ],
+        "per_core_max_error_c": [
+          8.412400782340796,
+          9.789168072038606,
+          11.565340347020829,
+          17.561787282155578,
+          12.474154047219983,
+          15.081339321974312,
+          19.926072176436143,
+          12.989153592717699
+        ],
+        "max_error_location": {
+          "core_name": "Core_6_L0",
+          "core_index": 6,
+          "step_1based": 5,
+          "time_s": 0.05,
+          "predicted_temp_c": 46.0239278235639,
+          "hotspot_temp_c": 65.95000000000005,
+          "signed_error_c": -19.926072176436143,
+          "abs_error_c": 19.926072176436143
+        },
+        "per_core_detailed": {
+          "Core_0_L0": {
+            "mse_c2": 16.95588432820292,
+            "rmse_c": 4.117752339347635,
+            "mae_c": 3.4448525966517645,
+            "max_error_c": 8.412400782340796,
+            "max_error_step_1based": 42,
+            "max_error_time_s": 0.42,
+            "pred_at_max_err_c": 48.70759921765921,
+            "hotspot_at_max_err_c": 57.120000000000005,
+            "final_pred_2s_c": 62.12120638564954,
+            "final_hotspot_2s_c": 58.52000000000004,
+            "final_error_2s_c": 3.6012063856495047
+          },
+          "Core_1_L0": {
+            "mse_c2": 22.05127245265355,
+            "rmse_c": 4.695878240824984,
+            "mae_c": 4.1507930638177095,
+            "max_error_c": 9.789168072038606,
+            "max_error_step_1based": 12,
+            "max_error_time_s": 0.12,
+            "pred_at_max_err_c": 46.24083192796142,
+            "hotspot_at_max_err_c": 56.03000000000003,
+            "final_pred_2s_c": 62.27453818467348,
+            "final_hotspot_2s_c": 57.68000000000001,
+            "final_error_2s_c": 4.594538184673475
+          },
+          "Core_2_L0": {
+            "mse_c2": 39.68230172151333,
+            "rmse_c": 6.299388995887882,
+            "mae_c": 5.4143013188842835,
+            "max_error_c": 11.565340347020829,
+            "max_error_step_1based": 51,
+            "max_error_time_s": 0.51,
+            "pred_at_max_err_c": 52.20465965297921,
+            "hotspot_at_max_err_c": 63.77000000000004,
+            "final_pred_2s_c": 71.2315012555015,
+            "final_hotspot_2s_c": 64.72000000000003,
+            "final_error_2s_c": 6.5115012555014715
+          },
+          "Core_3_L0": {
+            "mse_c2": 58.528867867063816,
+            "rmse_c": 7.65041618914055,
+            "mae_c": 6.0157215294070525,
+            "max_error_c": 17.561787282155578,
+            "max_error_step_1based": 8,
+            "max_error_time_s": 0.08,
+            "pred_at_max_err_c": 46.50821271784447,
+            "hotspot_at_max_err_c": 64.07000000000005,
+            "final_pred_2s_c": 73.72888189025744,
+            "final_hotspot_2s_c": 64.49000000000001,
+            "final_error_2s_c": 9.238881890257431
+          },
+          "Core_4_L0": {
+            "mse_c2": 51.12113884814071,
+            "rmse_c": 7.149904813921701,
+            "mae_c": 5.905738887161905,
+            "max_error_c": 12.474154047219983,
+            "max_error_step_1based": 8,
+            "max_error_time_s": 0.08,
+            "pred_at_max_err_c": 46.31584595278004,
+            "hotspot_at_max_err_c": 58.79000000000002,
+            "final_pred_2s_c": 71.30385636711485,
+            "final_hotspot_2s_c": 61.75,
+            "final_error_2s_c": 9.553856367114847
+          },
+          "Core_5_L0": {
+            "mse_c2": 64.12200878806492,
+            "rmse_c": 8.00762191840155,
+            "mae_c": 6.386101729212553,
+            "max_error_c": 15.081339321974312,
+            "max_error_step_1based": 6,
+            "max_error_time_s": 0.06,
+            "pred_at_max_err_c": 46.06866067802572,
+            "hotspot_at_max_err_c": 61.150000000000034,
+            "final_pred_2s_c": 72.95481508001342,
+            "final_hotspot_2s_c": 63.27000000000004,
+            "final_error_2s_c": 9.68481508001338
+          },
+          "Core_6_L0": {
+            "mse_c2": 81.79313035228608,
+            "rmse_c": 9.043955459437319,
+            "mae_c": 7.808649408988454,
+            "max_error_c": 19.926072176436143,
+            "max_error_step_1based": 5,
+            "max_error_time_s": 0.05,
+            "pred_at_max_err_c": 46.0239278235639,
+            "hotspot_at_max_err_c": 65.95000000000005,
+            "final_pred_2s_c": 75.4325376373584,
+            "final_hotspot_2s_c": 63.700000000000045,
+            "final_error_2s_c": 11.732537637358348
+          },
+          "Core_7_L0": {
+            "mse_c2": 53.083292676804156,
+            "rmse_c": 7.2858282080216625,
+            "mae_c": 6.123012112329551,
+            "max_error_c": 12.989153592717699,
+            "max_error_step_1based": 7,
+            "max_error_time_s": 0.07,
+            "pred_at_max_err_c": 46.22084640728234,
+            "hotspot_at_max_err_c": 59.210000000000036,
+            "final_pred_2s_c": 72.8895847291922,
+            "final_hotspot_2s_c": 65.92000000000002,
+            "final_error_2s_c": 6.969584729192178
+          }
+        },
+        "time_window_metrics": {
+          "0.00_to_0.10s": {
+            "description": "Steps 1..10 inclusive (t = 0.01..0.10 s, i.e. t in (0.0, 0.1] s)",
+            "step_range_1based_inclusive": [
+              1,
+              10
+            ],
+            "num_steps": 10,
+            "mse_loss_c2": 186.93030240555976,
+            "rmse_c": 13.672245697234956,
+            "mae_c": 13.07913728891744,
+            "max_error_c": 19.926072176436143,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 5,
+            "max_error_time_s": 0.05
+          },
+          "0.10_to_0.50s": {
+            "description": "Steps 11..50 inclusive (t = 0.11..0.50 s, i.e. t in (0.1, 0.5] s)",
+            "step_range_1based_inclusive": [
+              11,
+              50
+            ],
+            "num_steps": 40,
+            "mse_loss_c2": 95.94952803905434,
+            "rmse_c": 9.795382996037182,
+            "mae_c": 9.443018692747751,
+            "max_error_c": 16.53255701865932,
+            "max_error_core": "Core_3_L0",
+            "max_error_step_1based": 11,
+            "max_error_time_s": 0.11
+          },
+          "0.50_to_1.00s": {
+            "description": "Steps 51..100 inclusive (t = 0.51..1.00 s, i.e. t in (0.5, 1.0] s)",
+            "step_range_1based_inclusive": [
+              51,
+              100
+            ],
+            "num_steps": 50,
+            "mse_loss_c2": 37.144854929972674,
+            "rmse_c": 6.094657900979568,
+            "mae_c": 5.040404084556822,
+            "max_error_c": 13.023409200949189,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 61,
+            "max_error_time_s": 0.61
+          },
+          "1.00_to_2.00s": {
+            "description": "Steps 101..200 inclusive (t = 1.01..2.00 s, i.e. t in (1.0, 2.0] s)",
+            "step_range_1based_inclusive": [
+              101,
+              200
+            ],
+            "num_steps": 100,
+            "mse_loss_c2": 21.189205337518324,
+            "rmse_c": 4.603173398593444,
+            "mae_c": 3.706969413344063,
+            "max_error_c": 11.732537637358348,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 200,
+            "max_error_time_s": 2.0
+          }
+        }
+      },
+      "inference_benchmark_c01c": {
+        "full_200_steps_median_us": 168.9005,
+        "full_200_steps_mean_us": 184.85229149999998,
+        "full_per_step_median_us": 0.8445024999999999,
+        "recurrence_only_200_steps_median_us": 156.41,
+        "recurrence_only_200_steps_mean_us": 173.915168,
+        "benchmark_runs": 2000
+      },
+      "training_comparison": {
+        "train_c01a_mse_c2": 68.39333011417042,
+        "train_c01a_rmse_c": 8.270026004443421,
+        "train_c01a_mae_c": 6.983059159529056,
+        "train_c01a_max_error_c": 17.508234883833488,
+        "train_c01b_mse_c2": 58.742112909021905,
+        "train_c01b_rmse_c": 7.664340344023215,
+        "train_c01b_mae_c": 6.559169923553029,
+        "train_c01b_max_error_c": 17.768072868640637,
+        "train_combined_mse_c2": 63.56772151159616,
+        "train_combined_rmse_c": 7.972936818487662,
+        "unseen_c01c_mse_c2": 48.417237129341196,
+        "unseen_c01c_rmse_c": 6.958249573660117,
+        "unseen_c01c_mae_c": 5.65614633080666,
+        "unseen_c01c_max_error_c": 19.926072176436143
+      }
+    },
+    "Case2_B_then_A": {
+      "parameter_file": "/home/pardhu/temperature_project/stage_c/transient/models/one_speed/parameters/case2_final_B_then_A.json",
+      "parameter_sha256": "c962e8631a35df3cbae074b6d961b7336924022608d2733f250686739aa5cefe",
+      "tau_seconds": [
+        8.209285905380952,
+        8.134486470075517,
+        6.422935705372525,
+        5.886859774471171,
+        6.379558476326492,
+        6.099265583175122,
+        5.594736685282073,
+        6.092349946783023
+      ],
+      "alpha": [
+        0.001217391125583131,
+        0.0012285785814809724,
+        0.0015557090860776,
+        0.0016972565505925807,
+        0.0015662787005740852,
+        0.001638198342699445,
+        0.0017857977798038604,
+        0.0016400563923592009
+      ],
+      "unseen_c01c_metrics": {
+        "mse_loss_c2": 48.88871753416138,
+        "rmse_c": 6.99204673426611,
+        "mae_c": 5.67995880818745,
+        "max_error_c": 20.056402406985185,
+        "per_core_rmse_c": [
+          4.133331549987014,
+          4.686443633513362,
+          6.4091119392220905,
+          7.703363395572542,
+          7.152696908196128,
+          8.064048150585013,
+          8.99939060576933,
+          7.380044463054945
+        ],
+        "per_core_mae_c": [
+          3.533363348002422,
+          4.143123722739219,
+          5.218508794600313,
+          6.194511861025907,
+          5.8621141720940635,
+          6.574476030186516,
+          7.871854030501878,
+          6.041718506349282
+        ],
+        "per_core_max_error_c": [
+          8.15795889124798,
+          9.707835101291153,
+          12.241462990510534,
+          17.708914597370267,
+          12.896248118612426,
+          15.196552115855745,
+          20.056402406985185,
+          13.374521292534709
+        ],
+        "max_error_location": {
+          "core_name": "Core_6_L0",
+          "core_index": 6,
+          "step_1based": 7,
+          "time_s": 0.07,
+          "predicted_temp_c": 46.283597593014846,
+          "hotspot_temp_c": 66.34000000000003,
+          "signed_error_c": -20.056402406985185,
+          "abs_error_c": 20.056402406985185
+        },
+        "per_core_detailed": {
+          "Core_0_L0": {
+            "mse_c2": 17.08442970211807,
+            "rmse_c": 4.133331549987016,
+            "mae_c": 3.533363348002419,
+            "max_error_c": 8.15795889124798,
+            "max_error_step_1based": 42,
+            "max_error_time_s": 0.42,
+            "pred_at_max_err_c": 48.962041108752025,
+            "hotspot_at_max_err_c": 57.120000000000005,
+            "final_pred_2s_c": 63.18989290618806,
+            "final_hotspot_2s_c": 58.52000000000004,
+            "final_error_2s_c": 4.669892906188018
+          },
+          "Core_1_L0": {
+            "mse_c2": 21.962753930097907,
+            "rmse_c": 4.686443633513361,
+            "mae_c": 4.143123722739218,
+            "max_error_c": 9.707835101291153,
+            "max_error_step_1based": 10,
+            "max_error_time_s": 0.1,
+            "pred_at_max_err_c": 46.12216489870889,
+            "hotspot_at_max_err_c": 55.83000000000004,
+            "final_pred_2s_c": 63.43191547516408,
+            "final_hotspot_2s_c": 57.68000000000001,
+            "final_error_2s_c": 5.7519154751640755
+          },
+          "Core_2_L0": {
+            "mse_c2": 41.07671584947915,
+            "rmse_c": 6.4091119392220905,
+            "mae_c": 5.2185087946003135,
+            "max_error_c": 12.241462990510534,
+            "max_error_step_1based": 51,
+            "max_error_time_s": 0.51,
+            "pred_at_max_err_c": 51.528537009489504,
+            "hotspot_at_max_err_c": 63.77000000000004,
+            "final_pred_2s_c": 69.04030306824573,
+            "final_hotspot_2s_c": 64.72000000000003,
+            "final_error_2s_c": 4.320303068245707
+          },
+          "Core_3_L0": {
+            "mse_c2": 59.3418076042469,
+            "rmse_c": 7.7033633955725405,
+            "mae_c": 6.194511861025908,
+            "max_error_c": 17.708914597370267,
+            "max_error_step_1based": 9,
+            "max_error_time_s": 0.09,
+            "pred_at_max_err_c": 46.53108540262974,
+            "hotspot_at_max_err_c": 64.24000000000001,
+            "final_pred_2s_c": 71.37086563937643,
+            "final_hotspot_2s_c": 64.49000000000001,
+            "final_error_2s_c": 6.880865639376424
+          },
+          "Core_4_L0": {
+            "mse_c2": 51.161073060518405,
+            "rmse_c": 7.152696908196125,
+            "mae_c": 5.862114172094071,
+            "max_error_c": 12.896248118612426,
+            "max_error_step_1based": 61,
+            "max_error_time_s": 0.61,
+            "pred_at_max_err_c": 52.903751881387585,
+            "hotspot_at_max_err_c": 65.80000000000001,
+            "final_pred_2s_c": 69.16046492144307,
+            "final_hotspot_2s_c": 61.75,
+            "final_error_2s_c": 7.410464921443065
+          },
+          "Core_5_L0": {
+            "mse_c2": 65.0288725749535,
+            "rmse_c": 8.064048150585009,
+            "mae_c": 6.574476030186519,
+            "max_error_c": 15.196552115855745,
+            "max_error_step_1based": 31,
+            "max_error_time_s": 0.31,
+            "pred_at_max_err_c": 49.41344788414427,
+            "hotspot_at_max_err_c": 64.61000000000001,
+            "final_pred_2s_c": 70.51337910572742,
+            "final_hotspot_2s_c": 63.27000000000004,
+            "final_error_2s_c": 7.243379105727385
+          },
+          "Core_6_L0": {
+            "mse_c2": 80.98903127520921,
+            "rmse_c": 8.999390605769326,
+            "mae_c": 7.871854030501878,
+            "max_error_c": 20.056402406985185,
+            "max_error_step_1based": 7,
+            "max_error_time_s": 0.07,
+            "pred_at_max_err_c": 46.283597593014846,
+            "hotspot_at_max_err_c": 66.34000000000003,
+            "final_pred_2s_c": 72.81151310870912,
+            "final_hotspot_2s_c": 63.700000000000045,
+            "final_error_2s_c": 9.111513108709076
+          },
+          "Core_7_L0": {
+            "mse_c2": 54.46505627666792,
+            "rmse_c": 7.380044463054943,
+            "mae_c": 6.04171850634928,
+            "max_error_c": 13.374521292534709,
+            "max_error_step_1based": 61,
+            "max_error_time_s": 0.61,
+            "pred_at_max_err_c": 53.39547870746533,
+            "hotspot_at_max_err_c": 66.77000000000004,
+            "final_pred_2s_c": 70.48172265226697,
+            "final_hotspot_2s_c": 65.92000000000002,
+            "final_error_2s_c": 4.561722652266951
+          }
+        },
+        "time_window_metrics": {
+          "0.00_to_0.10s": {
+            "description": "Steps 1..10 inclusive (t = 0.01..0.10 s, i.e. t in (0.0, 0.1] s)",
+            "step_range_1based_inclusive": [
+              1,
+              10
+            ],
+            "num_steps": 10,
+            "mse_loss_c2": 188.98890678577277,
+            "rmse_c": 13.747323622646437,
+            "mae_c": 13.14215959394916,
+            "max_error_c": 20.056402406985185,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 7,
+            "max_error_time_s": 0.07
+          },
+          "0.10_to_0.50s": {
+            "description": "Steps 11..50 inclusive (t = 0.11..0.50 s, i.e. t in (0.1, 0.5] s)",
+            "step_range_1based_inclusive": [
+              11,
+              50
+            ],
+            "num_steps": 40,
+            "mse_loss_c2": 102.62561596580649,
+            "rmse_c": 10.1304301964826,
+            "mae_c": 9.742719097569292,
+            "max_error_c": 16.731335423505925,
+            "max_error_core": "Core_3_L0",
+            "max_error_step_1based": 11,
+            "max_error_time_s": 0.11
+          },
+          "0.50_to_1.00s": {
+            "description": "Steps 51..100 inclusive (t = 0.51..1.00 s, i.e. t in (0.5, 1.0] s)",
+            "step_range_1based_inclusive": [
+              51,
+              100
+            ],
+            "num_steps": 50,
+            "mse_loss_c2": 45.627741075567876,
+            "rmse_c": 6.754830943522411,
+            "mae_c": 5.717558263353253,
+            "max_error_c": 14.025527245971716,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 61,
+            "max_error_time_s": 0.61
+          },
+          "1.00_to_2.00s": {
+            "description": "Steps 101..200 inclusive (t = 1.01..2.00 s, i.e. t in (1.0, 2.0] s)",
+            "step_range_1based_inclusive": [
+              101,
+              200
+            ],
+            "num_steps": 100,
+            "mse_loss_c2": 15.014427465638953,
+            "rmse_c": 3.874845476356309,
+            "mae_c": 3.289834886275642,
+            "max_error_c": 9.111513108709076,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 200,
+            "max_error_time_s": 2.0
+          }
+        }
+      },
+      "inference_benchmark_c01c": {
+        "full_200_steps_median_us": 163.1445,
+        "full_200_steps_mean_us": 179.963783,
+        "full_per_step_median_us": 0.8157225,
+        "recurrence_only_200_steps_median_us": 155.99650000000003,
+        "recurrence_only_200_steps_mean_us": 170.565897,
+        "benchmark_runs": 2000
+      },
+      "training_comparison": {
+        "train_c01a_mse_c2": 65.70770728544021,
+        "train_c01a_rmse_c": 8.106029070108262,
+        "train_c01a_mae_c": 6.744341104022055,
+        "train_c01a_max_error_c": 17.655991369261763,
+        "train_c01b_mse_c2": 60.43888927551131,
+        "train_c01b_rmse_c": 7.774245254396809,
+        "train_c01b_mae_c": 6.217774261051126,
+        "train_c01b_max_error_c": 18.463088977768592,
+        "train_combined_mse_c2": 63.073298280475754,
+        "train_combined_rmse_c": 7.941869948599999,
+        "unseen_c01c_mse_c2": 48.88871753416138,
+        "unseen_c01c_rmse_c": 6.99204673426611,
+        "unseen_c01c_mae_c": 5.67995880818745,
+        "unseen_c01c_max_error_c": 20.056402406985185
+      }
+    },
+    "Case3_Joint_AB": {
+      "parameter_file": "/home/pardhu/temperature_project/stage_c/transient/models/one_speed/parameters/case3_final_joint_AB.json",
+      "parameter_sha256": "05e13cae17d3146dcf54fe2c8dac665de73b0547f115c37228f5eab091ccb4a7",
+      "tau_seconds": [
+        8.417452238358681,
+        8.355343124760523,
+        6.166260449030702,
+        5.651843854959965,
+        6.130789509115489,
+        5.840425946258926,
+        5.356403961040407,
+        5.837236096256071
+      ],
+      "alpha": [
+        0.0011873025268127164,
+        0.0011961230128714733,
+        0.001620414158938575,
+        0.0017677697404980823,
+        0.0016297817534072273,
+        0.001710738900978686,
+        0.0018651825474953225,
+        0.0017116729607686175
+      ],
+      "unseen_c01c_metrics": {
+        "mse_loss_c2": 48.30040745916159,
+        "rmse_c": 6.949849455863169,
+        "mae_c": 5.639999197711361,
+        "max_error_c": 20.00006741495301,
+        "per_core_rmse_c": [
+          4.115793761197795,
+          4.67785097763838,
+          6.333280532900933,
+          7.6500432703723735,
+          7.122773921429281,
+          8.008599224037441,
+          8.981554503449898,
+          7.308058299377947
+        ],
+        "per_core_mae_c": [
+          3.4929834354381772,
+          4.146230017495164,
+          5.271638127858024,
+          6.069063370893547,
+          5.833511809445512,
+          6.4294081899477415,
+          7.8486703710629335,
+          6.02848825954979
+        ],
+        "per_core_max_error_c": [
+          8.253429878025194,
+          9.737320108913643,
+          11.980922209039306,
+          17.65164159462111,
+          12.591327658854723,
+          15.148800059119587,
+          20.00006741495301,
+          13.107570713306437
+        ],
+        "max_error_location": {
+          "core_name": "Core_6_L0",
+          "core_index": 6,
+          "step_1based": 6,
+          "time_s": 0.06,
+          "predicted_temp_c": 46.149932585047026,
+          "hotspot_temp_c": 66.15000000000003,
+          "signed_error_c": -20.00006741495301,
+          "abs_error_c": 20.00006741495301
+        },
+        "per_core_detailed": {
+          "Core_0_L0": {
+            "mse_c2": 16.939758284714674,
+            "rmse_c": 4.115793761197793,
+            "mae_c": 3.492983435438177,
+            "max_error_c": 8.253429878025194,
+            "max_error_step_1based": 42,
+            "max_error_time_s": 0.42,
+            "pred_at_max_err_c": 48.86657012197481,
+            "hotspot_at_max_err_c": 57.120000000000005,
+            "final_pred_2s_c": 62.79043273376532,
+            "final_hotspot_2s_c": 58.52000000000004,
+            "final_error_2s_c": 4.270432733765283
+          },
+          "Core_1_L0": {
+            "mse_c2": 21.882289768992347,
+            "rmse_c": 4.67785097763838,
+            "mae_c": 4.146230017495164,
+            "max_error_c": 9.737320108913643,
+            "max_error_step_1based": 10,
+            "max_error_time_s": 0.1,
+            "pred_at_max_err_c": 46.0926798910864,
+            "hotspot_at_max_err_c": 55.83000000000004,
+            "final_pred_2s_c": 62.99978446031782,
+            "final_hotspot_2s_c": 57.68000000000001,
+            "final_error_2s_c": 5.319784460317813
+          },
+          "Core_2_L0": {
+            "mse_c2": 40.110442308421916,
+            "rmse_c": 6.3332805329009325,
+            "mae_c": 5.271638127858022,
+            "max_error_c": 11.980922209039306,
+            "max_error_step_1based": 51,
+            "max_error_time_s": 0.51,
+            "pred_at_max_err_c": 51.78907779096073,
+            "hotspot_at_max_err_c": 63.77000000000004,
+            "final_pred_2s_c": 69.89096271301653,
+            "final_hotspot_2s_c": 64.72000000000003,
+            "final_error_2s_c": 5.1709627130165075
+          },
+          "Core_3_L0": {
+            "mse_c2": 58.523162038569644,
+            "rmse_c": 7.6500432703723735,
+            "mae_c": 6.069063370893547,
+            "max_error_c": 17.65164159462111,
+            "max_error_step_1based": 8,
+            "max_error_time_s": 0.08,
+            "pred_at_max_err_c": 46.41835840537894,
+            "hotspot_at_max_err_c": 64.07000000000005,
+            "final_pred_2s_c": 72.28825549791927,
+            "final_hotspot_2s_c": 64.49000000000001,
+            "final_error_2s_c": 7.798255497919257
+          },
+          "Core_4_L0": {
+            "mse_c2": 50.73390833579308,
+            "rmse_c": 7.122773921429283,
+            "mae_c": 5.833511809445513,
+            "max_error_c": 12.591327658854723,
+            "max_error_step_1based": 61,
+            "max_error_time_s": 0.61,
+            "pred_at_max_err_c": 53.20867234114529,
+            "hotspot_at_max_err_c": 65.80000000000001,
+            "final_pred_2s_c": 69.9921124082377,
+            "final_hotspot_2s_c": 61.75,
+            "final_error_2s_c": 8.242112408237702
+          },
+          "Core_5_L0": {
+            "mse_c2": 64.13766153125312,
+            "rmse_c": 8.008599224037441,
+            "mae_c": 6.429408189947747,
+            "max_error_c": 15.148800059119587,
+            "max_error_step_1based": 6,
+            "max_error_time_s": 0.06,
+            "pred_at_max_err_c": 46.00119994088045,
+            "hotspot_at_max_err_c": 61.150000000000034,
+            "final_pred_2s_c": 71.46442207798145,
+            "final_hotspot_2s_c": 63.27000000000004,
+            "final_error_2s_c": 8.194422077981415
+          },
+          "Core_6_L0": {
+            "mse_c2": 80.66832129844107,
+            "rmse_c": 8.981554503449894,
+            "mae_c": 7.848670371062932,
+            "max_error_c": 20.00006741495301,
+            "max_error_step_1based": 6,
+            "max_error_time_s": 0.06,
+            "pred_at_max_err_c": 46.149932585047026,
+            "hotspot_at_max_err_c": 66.15000000000003,
+            "final_pred_2s_c": 73.83508207246774,
+            "final_hotspot_2s_c": 63.700000000000045,
+            "final_error_2s_c": 10.135082072467696
+          },
+          "Core_7_L0": {
+            "mse_c2": 53.40771610710688,
+            "rmse_c": 7.308058299377946,
+            "mae_c": 6.028488259549792,
+            "max_error_c": 13.107570713306437,
+            "max_error_step_1based": 46,
+            "max_error_time_s": 0.46,
+            "pred_at_max_err_c": 51.52242928669356,
+            "hotspot_at_max_err_c": 64.63,
+            "final_pred_2s_c": 71.41919243895879,
+            "final_hotspot_2s_c": 65.92000000000002,
+            "final_error_2s_c": 5.499192438958772
+          }
+        },
+        "time_window_metrics": {
+          "0.00_to_0.10s": {
+            "description": "Steps 1..10 inclusive (t = 0.01..0.10 s, i.e. t in (0.0, 0.1] s)",
+            "step_range_1based_inclusive": [
+              1,
+              10
+            ],
+            "num_steps": 10,
+            "mse_loss_c2": 188.19212422259764,
+            "rmse_c": 13.718313461304113,
+            "mae_c": 13.117793822043529,
+            "max_error_c": 20.00006741495301,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 6,
+            "max_error_time_s": 0.06
+          },
+          "0.10_to_0.50s": {
+            "description": "Steps 11..50 inclusive (t = 0.11..0.50 s, i.e. t in (0.1, 0.5] s)",
+            "step_range_1based_inclusive": [
+              11,
+              50
+            ],
+            "num_steps": 40,
+            "mse_loss_c2": 99.99828191449849,
+            "rmse_c": 9.999914095355944,
+            "mae_c": 9.626605683932869,
+            "max_error_c": 16.654801173905277,
+            "max_error_core": "Core_3_L0",
+            "max_error_step_1based": 11,
+            "max_error_time_s": 0.11
+          },
+          "0.50_to_1.00s": {
+            "description": "Steps 51..100 inclusive (t = 0.51..1.00 s, i.e. t in (0.5, 1.0] s)",
+            "step_range_1based_inclusive": [
+              51,
+              100
+            ],
+            "num_steps": 50,
+            "mse_loss_c2": 42.12373516048592,
+            "rmse_c": 6.4902800525467255,
+            "mae_c": 5.4543939643031,
+            "max_error_c": 13.637506416965785,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 61,
+            "max_error_time_s": 0.61
+          },
+          "1.00_to_2.00s": {
+            "description": "Steps 101..200 inclusive (t = 1.01..2.00 s, i.e. t in (1.0, 2.0] s)",
+            "step_range_1based_inclusive": [
+              101,
+              200
+            ],
+            "num_steps": 100,
+            "mse_loss_c2": 16.720422150021065,
+            "rmse_c": 4.089061279807514,
+            "mae_c": 3.390379757493672,
+            "max_error_c": 10.135082072467696,
+            "max_error_core": "Core_6_L0",
+            "max_error_step_1based": 200,
+            "max_error_time_s": 2.0
+          }
+        }
+      },
+      "inference_benchmark_c01c": {
+        "full_200_steps_median_us": 161.76049999999998,
+        "full_200_steps_mean_us": 178.146739,
+        "full_per_step_median_us": 0.8088024999999999,
+        "recurrence_only_200_steps_median_us": 155.3915,
+        "recurrence_only_200_steps_mean_us": 171.14345500000002,
+        "benchmark_runs": 2000
+      },
+      "training_comparison": {
+        "train_c01a_mse_c2": 66.11032541121729,
+        "train_c01a_rmse_c": 8.130825629123853,
+        "train_c01a_mae_c": 6.808898512786718,
+        "train_c01a_max_error_c": 17.59427781511495,
+        "train_c01b_mse_c2": 59.37943814267144,
+        "train_c01b_rmse_c": 7.705805483054412,
+        "train_c01b_mae_c": 6.323566905146063,
+        "train_c01b_max_error_c": 18.194117080101137,
+        "train_combined_mse_c2": 62.74488177694437,
+        "train_combined_rmse_c": 7.9211666929149,
+        "unseen_c01c_mse_c2": 48.30040745916159,
+        "unseen_c01c_rmse_c": 6.949849455863169,
+        "unseen_c01c_mae_c": 5.639999197711361,
+        "unseen_c01c_max_error_c": 20.00006741495301
+      }
+    }
+  }
+}

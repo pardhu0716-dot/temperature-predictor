@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" style="background:#0f172a;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+<text x="550.0" y="38" text-anchor="middle" fill="#f8fafc" font-size="21" font-weight="700">Unseen Generalization Consistency — Pilot C-01C vs. Pilot C-01D (RMSE &amp; MAE)</text>
+<text x="550.0" y="64" text-anchor="middle" fill="#94a3b8" font-size="13">Comparing Frozen One-Speed and Two-Speed Models Across Two Distinct Unseen Asynchronous Workloads</text>
+<rect x="360" y="78" width="16" height="16" fill="#38bdf8" rx="3"/>
+<text x="384" y="91" fill="#e2e8f0" font-size="13" font-weight="600">Unseen Pilot C-01C</text>
+<rect x="570" y="78" width="16" height="16" fill="#22c55e" rx="3"/>
+<text x="594" y="91" fill="#e2e8f0" font-size="13" font-weight="600">Independent Pilot C-01D (Seed 20261119)</text>
+<rect x="75.0" y="120.0" width="440.0" height="370.0" fill="#1e293b" stroke="#334155" stroke-width="1.2" rx="6"/>
+<text x="295.0" y="110.0" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="700">Unseen RMSE (°C): C-01C vs. C-01D</text>
+<line x1="75.0" y1="490.0" x2="515.0" y2="490.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="494.0" text-anchor="end" fill="#94a3b8" font-size="11">0°C</text>
+<line x1="75.0" y1="443.8" x2="515.0" y2="443.8" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="447.8" text-anchor="end" fill="#94a3b8" font-size="11">1°C</text>
+<line x1="75.0" y1="397.5" x2="515.0" y2="397.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="401.5" text-anchor="end" fill="#94a3b8" font-size="11">2°C</text>
+<line x1="75.0" y1="351.2" x2="515.0" y2="351.2" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="355.2" text-anchor="end" fill="#94a3b8" font-size="11">3°C</text>
+<line x1="75.0" y1="305.0" x2="515.0" y2="305.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="309.0" text-anchor="end" fill="#94a3b8" font-size="11">4°C</text>
+<line x1="75.0" y1="258.8" x2="515.0" y2="258.8" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="262.8" text-anchor="end" fill="#94a3b8" font-size="11">5°C</text>
+<line x1="75.0" y1="212.5" x2="515.0" y2="212.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="216.5" text-anchor="end" fill="#94a3b8" font-size="11">6°C</text>
+<line x1="75.0" y1="166.2" x2="515.0" y2="166.2" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="170.2" text-anchor="end" fill="#94a3b8" font-size="11">7°C</text>
+<line x1="75.0" y1="120.0" x2="515.0" y2="120.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="124.0" text-anchor="end" fill="#94a3b8" font-size="11">8°C</text>
+<rect x="93.0" y="168.6" width="34.0" height="321.4" fill="#38bdf8" rx="3"/>
+<text x="110.0" y="162.6" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">6.95</text>
+<rect x="133.0" y="157.5" width="34.0" height="332.5" fill="#22c55e" rx="3"/>
+<text x="150.0" y="151.5" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">7.19</text>
+<text x="130.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">1-Spd Case 3</text>
+<rect x="203.0" y="413.2" width="34.0" height="76.8" fill="#38bdf8" rx="3"/>
+<text x="220.0" y="407.2" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.66</text>
+<rect x="243.0" y="409.1" width="34.0" height="80.9" fill="#22c55e" rx="3"/>
+<text x="260.0" y="403.1" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.75</text>
+<text x="240.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">2-Spd Case 1</text>
+<rect x="313.0" y="406.5" width="34.0" height="83.5" fill="#38bdf8" rx="3"/>
+<text x="330.0" y="400.5" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.81</text>
+<rect x="353.0" y="394.4" width="34.0" height="95.6" fill="#22c55e" rx="3"/>
+<text x="370.0" y="388.4" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">2.07</text>
+<text x="350.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">2-Spd Case 2</text>
+<rect x="423.0" y="413.4" width="34.0" height="76.6" fill="#38bdf8" rx="3"/>
+<text x="440.0" y="407.4" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.66</text>
+<rect x="463.0" y="403.9" width="34.0" height="86.1" fill="#22c55e" rx="3"/>
+<text x="480.0" y="397.9" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.86</text>
+<text x="460.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">2-Spd Case 3</text>
+<rect x="595.0" y="120.0" width="440.0" height="370.0" fill="#1e293b" stroke="#334155" stroke-width="1.2" rx="6"/>
+<text x="815.0" y="110.0" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="700">Unseen MAE (°C): C-01C vs. C-01D</text>
+<line x1="595.0" y1="490.0" x2="1035.0" y2="490.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="494.0" text-anchor="end" fill="#94a3b8" font-size="11">0°C</text>
+<line x1="595.0" y1="443.8" x2="1035.0" y2="443.8" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="447.8" text-anchor="end" fill="#94a3b8" font-size="11">1°C</text>
+<line x1="595.0" y1="397.5" x2="1035.0" y2="397.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="401.5" text-anchor="end" fill="#94a3b8" font-size="11">2°C</text>
+<line x1="595.0" y1="351.2" x2="1035.0" y2="351.2" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="355.2" text-anchor="end" fill="#94a3b8" font-size="11">3°C</text>
+<line x1="595.0" y1="305.0" x2="1035.0" y2="305.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="309.0" text-anchor="end" fill="#94a3b8" font-size="11">4°C</text>
+<line x1="595.0" y1="258.8" x2="1035.0" y2="258.8" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="262.8" text-anchor="end" fill="#94a3b8" font-size="11">5°C</text>
+<line x1="595.0" y1="212.5" x2="1035.0" y2="212.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="216.5" text-anchor="end" fill="#94a3b8" font-size="11">6°C</text>
+<line x1="595.0" y1="166.2" x2="1035.0" y2="166.2" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="170.2" text-anchor="end" fill="#94a3b8" font-size="11">7°C</text>
+<line x1="595.0" y1="120.0" x2="1035.0" y2="120.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="124.0" text-anchor="end" fill="#94a3b8" font-size="11">8°C</text>
+<rect x="613.0" y="229.2" width="34.0" height="260.8" fill="#38bdf8" rx="3"/>
+<text x="630.0" y="223.2" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">5.64</text>
+<rect x="653.0" y="223.2" width="34.0" height="266.8" fill="#22c55e" rx="3"/>
+<text x="670.0" y="217.2" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">5.77</text>
+<text x="650.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">1-Spd Case 3</text>
+<rect x="723.0" y="429.4" width="34.0" height="60.6" fill="#38bdf8" rx="3"/>
+<text x="740.0" y="423.4" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.31</text>
+<rect x="763.0" y="424.0" width="34.0" height="66.0" fill="#22c55e" rx="3"/>
+<text x="780.0" y="418.0" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.43</text>
+<text x="760.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">2-Spd Case 1</text>
+<rect x="833.0" y="426.3" width="34.0" height="63.7" fill="#38bdf8" rx="3"/>
+<text x="850.0" y="420.3" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.38</text>
+<rect x="873.0" y="413.6" width="34.0" height="76.4" fill="#22c55e" rx="3"/>
+<text x="890.0" y="407.6" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.65</text>
+<text x="870.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">2-Spd Case 2</text>
+<rect x="943.0" y="430.7" width="34.0" height="59.3" fill="#38bdf8" rx="3"/>
+<text x="960.0" y="424.7" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.28</text>
+<rect x="983.0" y="420.3" width="34.0" height="69.7" fill="#22c55e" rx="3"/>
+<text x="1000.0" y="414.3" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="700">1.51</text>
+<text x="980.0" y="512.0" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600">2-Spd Case 3</text>
+</svg>

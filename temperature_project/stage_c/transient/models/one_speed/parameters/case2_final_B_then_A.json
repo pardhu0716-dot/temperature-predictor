@@ -1,0 +1,216 @@
+{
+  "model_type": "one_speed_discrete_transient_8core",
+  "equation": "T[k+1] = T[k] + alpha * (T_ss(P[k]) - T[k]), where T_ss(P[k]) = 45.0 + R @ P[k]",
+  "dt_seconds": 0.01,
+  "ambient_temp_c": 45.0,
+  "core_names": [
+    "Core_0_L0",
+    "Core_1_L0",
+    "Core_2_L0",
+    "Core_3_L0",
+    "Core_4_L0",
+    "Core_5_L0",
+    "Core_6_L0",
+    "Core_7_L0"
+  ],
+  "tau_seconds": [
+    8.209285905380952,
+    8.134486470075517,
+    6.422935705372525,
+    5.886859774471171,
+    6.379558476326492,
+    6.099265583175122,
+    5.594736685282073,
+    6.092349946783023
+  ],
+  "alpha": [
+    0.001217391125583131,
+    0.0012285785814809724,
+    0.0015557090860776,
+    0.0016972565505925807,
+    0.0015662787005740852,
+    0.001638198342699445,
+    0.0017857977798038604,
+    0.0016400563923592009
+  ],
+  "per_core_parameters": {
+    "Core_0_L0": {
+      "tau_seconds": 8.209285905380952,
+      "alpha": 0.001217391125583131
+    },
+    "Core_1_L0": {
+      "tau_seconds": 8.134486470075517,
+      "alpha": 0.0012285785814809724
+    },
+    "Core_2_L0": {
+      "tau_seconds": 6.422935705372525,
+      "alpha": 0.0015557090860776
+    },
+    "Core_3_L0": {
+      "tau_seconds": 5.886859774471171,
+      "alpha": 0.0016972565505925807
+    },
+    "Core_4_L0": {
+      "tau_seconds": 6.379558476326492,
+      "alpha": 0.0015662787005740852
+    },
+    "Core_5_L0": {
+      "tau_seconds": 6.099265583175122,
+      "alpha": 0.001638198342699445
+    },
+    "Core_6_L0": {
+      "tau_seconds": 5.594736685282073,
+      "alpha": 0.0017857977798038604
+    },
+    "Core_7_L0": {
+      "tau_seconds": 6.092349946783023,
+      "alpha": 0.0016400563923592009
+    }
+  },
+  "strategy": "Case 2 Final (B then A: Fit on C-01B, then refine on C-01A only)",
+  "step1_optimization": {
+    "optimizer": "L-BFGS-B",
+    "gradient_mode": "exact_analytical",
+    "success": true,
+    "status": 0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "nit": 22,
+    "nfev": 40,
+    "final_objective": 58.742112909022225,
+    "max_grad_abs": 8.401148264626045e-06,
+    "init_tau_seconds": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tau_bounds_seconds": [
+      0.0001,
+      10000.0
+    ],
+    "calibration_time_ms": 40.583638
+  },
+  "step2_optimization": {
+    "optimizer": "L-BFGS-B",
+    "gradient_mode": "exact_analytical",
+    "success": true,
+    "status": 0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "nit": 9,
+    "nfev": 12,
+    "final_objective": 65.70770728544021,
+    "max_grad_abs": 3.6966642383324653e-06,
+    "init_tau_seconds": [
+      8.787858514555417,
+      8.750710136153677,
+      5.795243591674216,
+      5.3127300823378105,
+      5.770073242783564,
+      5.469839870047071,
+      5.016057714987304,
+      5.471278720852091
+    ],
+    "tau_bounds_seconds": [
+      0.0001,
+      10000.0
+    ],
+    "calibration_time_ms": 16.653276
+  },
+  "total_calibration_time_ms": 57.236914,
+  "evaluation": {
+    "c01a_metrics": {
+      "mse_loss_c2": 65.70770728544021,
+      "rmse_c": 8.106029070108262,
+      "mae_c": 6.744341104022055,
+      "max_error_c": 17.655991369261763,
+      "per_core_rmse_c": [
+        5.990133635565703,
+        6.089085400233442,
+        8.09749609247263,
+        8.94255941915866,
+        8.135366547821752,
+        8.658083005548622,
+        9.552629150955292,
+        8.646668171809834
+      ],
+      "per_core_mae_c": [
+        5.075711468271737,
+        5.1517873017992,
+        6.815356115224846,
+        7.520375668224708,
+        6.852606435270295,
+        7.266885966263526,
+        8.009663915063566,
+        7.262341962058555
+      ],
+      "per_core_max_error_c": [
+        10.553344873620688,
+        10.796832004543184,
+        14.673068303413388,
+        16.252032663887945,
+        14.679399028670844,
+        15.95934944869532,
+        17.655991369261763,
+        15.854988400854218
+      ]
+    },
+    "c01b_metrics": {
+      "mse_loss_c2": 60.43888927551131,
+      "rmse_c": 7.774245254396809,
+      "mae_c": 6.217774261051126,
+      "max_error_c": 18.463088977768592,
+      "per_core_rmse_c": [
+        4.883771099938708,
+        4.952605583024915,
+        7.916136860901293,
+        8.735962833698942,
+        7.930527415038412,
+        8.522919526071352,
+        9.402154420158299,
+        8.497964019994937
+      ],
+      "per_core_mae_c": [
+        4.468618597051724,
+        4.545600765036802,
+        6.314226788945514,
+        6.992656729113885,
+        6.335366415826218,
+        6.791826729938125,
+        7.518621350346235,
+        6.775276712150499
+      ],
+      "per_core_max_error_c": [
+        8.620808061990466,
+        8.793223849032486,
+        15.354559855851328,
+        16.92480567082034,
+        15.322668558948806,
+        16.73925059884519,
+        18.463088977768592,
+        16.64267952664057
+      ]
+    },
+    "combined_loss_c2": 63.073298280475754,
+    "combined_rmse_c": 7.941869948599999
+  },
+  "inference_benchmark": {
+    "full_200_steps_median_us": 166.80599999999998,
+    "full_200_steps_mean_us": 209.4800085,
+    "full_per_step_median_us": 0.8340299999999999,
+    "recurrence_only_200_steps_median_us": 157.0875,
+    "recurrence_only_200_steps_mean_us": 176.79278249999996,
+    "benchmark_runs": 2000
+  },
+  "provenance": {
+    "r_matrix_path": "/home/pardhu/temperature_project/dataset/Sample_dataset/2D_floorplans/Style_1/fp_001/generated_samples/thermal_matrix_fp001.csv",
+    "r_matrix_sha256": "a093aba2fea1617e406453ed6d9fff1366fa03de9e7cc7570486c640e2fa68cb",
+    "c01a_ptrace_sha256": "b480b39902c4e0aefae7a920579cc2f3b0536fed889a7ab2766c8f446db7c53c",
+    "c01a_ttrace_sha256": "c61847f1122bad78c1b1ae35aa6b1f24833aa544f61b13583b776c06713e3077",
+    "c01b_ptrace_sha256": "ac76e6770622478f33c920b60af36664c4a4f4cd254c3241948fe735d751f5cc",
+    "c01b_ttrace_sha256": "016c9215e9eae0e580cce0594219698922eded51f6f3ebc51c6e66cdce843aac"
+  }
+}

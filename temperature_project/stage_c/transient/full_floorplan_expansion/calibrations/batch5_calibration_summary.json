@@ -1,0 +1,29 @@
+{
+  "batch": "batch5",
+  "floorplans": {
+    "Style_4/fp_003": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp003_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "b40630314461ecf1013cdc779ba8be7abfa6d90605ef1cf3156c072375d2f295",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp003_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "354c428d05380a7f64a9279d195fbd6f51ff5852652a17f3c6288d5228cf06c3",
+      "one_speed_train_combined_rmse_c": 6.095475022756046,
+      "two_speed_train_combined_rmse_c": 0.6553916339665053
+    },
+    "Style_4/fp_004": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp004_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "1dc9361241721ac85dfac02bf0f839e0bdfa2c3df377f23d7f504cff268fcbeb",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp004_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "ce26bcf486df75eff22883484693437e9f6aa77a0f74225d8c46737e526d1767",
+      "one_speed_train_combined_rmse_c": 5.84650531995649,
+      "two_speed_train_combined_rmse_c": 0.6162350446640663
+    },
+    "Style_4/fp_005": {
+      "one_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp005_one_speed_joint_AB.json",
+      "one_speed_param_sha256": "2cf5824ff21504f11230113de8a7d97d00dedc34d904ebc4da79a494c3e00fe8",
+      "two_speed_param_file": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/calibrations/style4_fp005_two_speed_joint_AB.json",
+      "two_speed_param_sha256": "07d581245102d8121b6d66a8c0b3199915f51119b5f857263a584e55496e9e92",
+      "one_speed_train_combined_rmse_c": 5.722798688320446,
+      "two_speed_train_combined_rmse_c": 0.5731108963649539
+    }
+  }
+}

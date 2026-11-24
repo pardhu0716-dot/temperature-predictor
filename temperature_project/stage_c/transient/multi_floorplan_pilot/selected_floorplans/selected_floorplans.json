@@ -1,0 +1,63 @@
+{
+  "checkpoint": "Checkpoint 1 - Inventory and Selection",
+  "reference_baseline": "Style_1/fp_001",
+  "selected_floorplans": [
+    {
+      "full_name": "Style_2/fp_003",
+      "style": "Style_2",
+      "floorplan_id": "fp_003",
+      "num_active_cores_N": 8,
+      "num_big_cores": 2,
+      "num_little_cores": 6,
+      "num_passive_fill_blocks": 1,
+      "total_blocks": 9,
+      "big_core_names": ["Core_6_L0", "Core_7_L0"],
+      "die_dimensions_mm": [12.0, 6.0],
+      "die_area_mm2": 72.0,
+      "die_aspect_ratio": 2.0,
+      "active_area_fraction": 0.7778,
+      "big_big_center_dist_mm": 4.0,
+      "r_offdiag_to_diag_sum_ratio": 3.741279,
+      "r_big_big_coupling_kw": 1.185281,
+      "selection_rationale": "Permuted Big-core IDs (Core_6_L0, Core_7_L0), compact 12x6 mm (2.0:1) die, minimal passive blocks (1 FILL), highest off-diagonal thermal coupling ratio (3.741) in Stage A."
+    },
+    {
+      "full_name": "Style_3/fp_001",
+      "style": "Style_3",
+      "floorplan_id": "fp_001",
+      "num_active_cores_N": 8,
+      "num_big_cores": 2,
+      "num_little_cores": 6,
+      "num_passive_fill_blocks": 9,
+      "total_blocks": 17,
+      "big_core_names": ["Core_0_L0", "Core_1_L0"],
+      "die_dimensions_mm": [7.0, 14.0],
+      "die_area_mm2": 98.0,
+      "die_aspect_ratio": 0.5,
+      "active_area_fraction": 0.5714,
+      "big_big_center_dist_mm": 8.0,
+      "r_offdiag_to_diag_sum_ratio": 3.533176,
+      "r_big_big_coupling_kw": 1.109603,
+      "selection_rationale": "Non-numeric .flp core ordering (Core_0, Core_2, Core_1, ...), tall narrow 7x14 mm (0.5:1) die, 9 FILL blocks, separated Big cores (8.0 mm center distance)."
+    },
+    {
+      "full_name": "Style_4/fp_007",
+      "style": "Style_4",
+      "floorplan_id": "fp_007",
+      "num_active_cores_N": 8,
+      "num_big_cores": 2,
+      "num_little_cores": 6,
+      "num_passive_fill_blocks": 10,
+      "total_blocks": 18,
+      "big_core_names": ["Core_0_L0", "Core_1_L0"],
+      "die_dimensions_mm": [14.0, 14.0],
+      "die_area_mm2": 196.0,
+      "die_aspect_ratio": 1.0,
+      "active_area_fraction": 0.2857,
+      "big_big_center_dist_mm": 11.6619,
+      "r_offdiag_to_diag_sum_ratio": 3.567253,
+      "r_big_big_coupling_kw": 1.056315,
+      "selection_rationale": "Largest square die (14x14 mm = 196 mm2, 28.57% active silicon, 10 FILL blocks), maximum Big-to-Big separation (11.66 mm) and lowest Big-to-Big thermal coupling (1.0563 K/W) in Stage A."
+    }
+  ]
+}

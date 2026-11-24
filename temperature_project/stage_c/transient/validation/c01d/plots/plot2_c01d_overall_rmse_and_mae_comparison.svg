@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" style="background:#0f172a;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+<text x="550.0" y="38" text-anchor="middle" fill="#f8fafc" font-size="21" font-weight="700">Independent C-01D Overall Accuracy — All 6 Frozen Models (RMSE &amp; MAE)</text>
+<text x="550.0" y="64" text-anchor="middle" fill="#94a3b8" font-size="13">One-Speed Cases 1/2/3 vs. Two-Speed Cases 1/2/3 on Fresh Seeded Workload C-01D (Zero Recalibration)</text>
+<rect x="75.0" y="110.0" width="440.0" height="380.0" fill="#1e293b" stroke="#334155" stroke-width="1.2" rx="6"/>
+<text x="295.0" y="98.0" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="700">Independent C-01D RMSE (°C) — Lower is Better</text>
+<line x1="75.0" y1="490.0" x2="515.0" y2="490.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="494.0" text-anchor="end" fill="#94a3b8" font-size="11">0°C</text>
+<line x1="75.0" y1="442.5" x2="515.0" y2="442.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="446.5" text-anchor="end" fill="#94a3b8" font-size="11">1°C</text>
+<line x1="75.0" y1="395.0" x2="515.0" y2="395.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="399.0" text-anchor="end" fill="#94a3b8" font-size="11">2°C</text>
+<line x1="75.0" y1="347.5" x2="515.0" y2="347.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="351.5" text-anchor="end" fill="#94a3b8" font-size="11">3°C</text>
+<line x1="75.0" y1="300.0" x2="515.0" y2="300.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="304.0" text-anchor="end" fill="#94a3b8" font-size="11">4°C</text>
+<line x1="75.0" y1="252.5" x2="515.0" y2="252.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="256.5" text-anchor="end" fill="#94a3b8" font-size="11">5°C</text>
+<line x1="75.0" y1="205.0" x2="515.0" y2="205.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="209.0" text-anchor="end" fill="#94a3b8" font-size="11">6°C</text>
+<line x1="75.0" y1="157.5" x2="515.0" y2="157.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="161.5" text-anchor="end" fill="#94a3b8" font-size="11">7°C</text>
+<line x1="75.0" y1="110.0" x2="515.0" y2="110.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="67.0" y="114.0" text-anchor="end" fill="#94a3b8" font-size="11">8°C</text>
+<rect x="98.4" y="149.5" width="46.0" height="340.5" fill="#ef4444" rx="3"/>
+<text x="121.4" y="142.5" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">7.17°C</text>
+<text x="121.4" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">1-Speed</text>
+<text x="121.4" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 1 (A→B)</text>
+<rect x="167.9" y="145.6" width="46.0" height="344.4" fill="#f97316" rx="3"/>
+<text x="190.9" y="138.6" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">7.25°C</text>
+<text x="190.9" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">1-Speed</text>
+<text x="190.9" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 2 (B→A)</text>
+<rect x="237.3" y="148.5" width="46.0" height="341.5" fill="#fb7185" rx="3"/>
+<text x="260.3" y="141.5" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">7.19°C</text>
+<text x="260.3" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">1-Speed</text>
+<text x="260.3" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 3 (Joint)</text>
+<rect x="306.7" y="406.9" width="46.0" height="83.1" fill="#38bdf8" rx="3"/>
+<text x="329.7" y="399.9" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">1.75°C</text>
+<text x="329.7" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2-Speed</text>
+<text x="329.7" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 1 (A→B)</text>
+<rect x="376.1" y="391.8" width="46.0" height="98.2" fill="#a855f7" rx="3"/>
+<text x="399.1" y="384.8" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">2.07°C</text>
+<text x="399.1" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2-Speed</text>
+<text x="399.1" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 2 (B→A)</text>
+<rect x="445.6" y="401.6" width="46.0" height="88.4" fill="#22c55e" rx="3"/>
+<text x="468.6" y="394.6" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">1.86°C</text>
+<text x="468.6" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2-Speed</text>
+<text x="468.6" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 3 (Joint)</text>
+<rect x="595.0" y="110.0" width="440.0" height="380.0" fill="#1e293b" stroke="#334155" stroke-width="1.2" rx="6"/>
+<text x="815.0" y="98.0" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="700">Independent C-01D MAE (°C) — Lower is Better</text>
+<line x1="595.0" y1="490.0" x2="1035.0" y2="490.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="494.0" text-anchor="end" fill="#94a3b8" font-size="11">0°C</text>
+<line x1="595.0" y1="442.5" x2="1035.0" y2="442.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="446.5" text-anchor="end" fill="#94a3b8" font-size="11">1°C</text>
+<line x1="595.0" y1="395.0" x2="1035.0" y2="395.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="399.0" text-anchor="end" fill="#94a3b8" font-size="11">2°C</text>
+<line x1="595.0" y1="347.5" x2="1035.0" y2="347.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="351.5" text-anchor="end" fill="#94a3b8" font-size="11">3°C</text>
+<line x1="595.0" y1="300.0" x2="1035.0" y2="300.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="304.0" text-anchor="end" fill="#94a3b8" font-size="11">4°C</text>
+<line x1="595.0" y1="252.5" x2="1035.0" y2="252.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="256.5" text-anchor="end" fill="#94a3b8" font-size="11">5°C</text>
+<line x1="595.0" y1="205.0" x2="1035.0" y2="205.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="209.0" text-anchor="end" fill="#94a3b8" font-size="11">6°C</text>
+<line x1="595.0" y1="157.5" x2="1035.0" y2="157.5" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="161.5" text-anchor="end" fill="#94a3b8" font-size="11">7°C</text>
+<line x1="595.0" y1="110.0" x2="1035.0" y2="110.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="587.0" y="114.0" text-anchor="end" fill="#94a3b8" font-size="11">8°C</text>
+<rect x="618.4" y="215.1" width="46.0" height="274.9" fill="#ef4444" rx="3"/>
+<text x="641.4" y="208.1" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">5.79°C</text>
+<text x="641.4" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">1-Speed</text>
+<text x="641.4" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 1 (A→B)</text>
+<rect x="687.9" y="214.1" width="46.0" height="275.9" fill="#f97316" rx="3"/>
+<text x="710.9" y="207.1" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">5.81°C</text>
+<text x="710.9" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">1-Speed</text>
+<text x="710.9" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 2 (B→A)</text>
+<rect x="757.3" y="216.0" width="46.0" height="274.0" fill="#fb7185" rx="3"/>
+<text x="780.3" y="209.0" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">5.77°C</text>
+<text x="780.3" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">1-Speed</text>
+<text x="780.3" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 3 (Joint)</text>
+<rect x="826.7" y="422.2" width="46.0" height="67.8" fill="#38bdf8" rx="3"/>
+<text x="849.7" y="415.2" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">1.43°C</text>
+<text x="849.7" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2-Speed</text>
+<text x="849.7" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 1 (A→B)</text>
+<rect x="896.1" y="411.5" width="46.0" height="78.5" fill="#a855f7" rx="3"/>
+<text x="919.1" y="404.5" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">1.65°C</text>
+<text x="919.1" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2-Speed</text>
+<text x="919.1" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 2 (B→A)</text>
+<rect x="965.6" y="418.5" width="46.0" height="71.5" fill="#22c55e" rx="3"/>
+<text x="988.6" y="411.5" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">1.51°C</text>
+<text x="988.6" y="508.0" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="600">2-Speed</text>
+<text x="988.6" y="522.0" text-anchor="middle" fill="#94a3b8" font-size="10">Case 3 (Joint)</text>
+</svg>

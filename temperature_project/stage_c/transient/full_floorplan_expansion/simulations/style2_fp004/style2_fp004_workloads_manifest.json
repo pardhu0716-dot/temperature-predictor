@@ -1,0 +1,505 @@
+{
+  "batch": "batch3",
+  "full_name": "Style_2/fp_004",
+  "tag": "style2_fp004",
+  "num_active_cores": 8,
+  "num_passive_blocks": 1,
+  "all_block_names": [
+    "Core_0_L0",
+    "Core_1_L0",
+    "Core_2_L0",
+    "Core_3_L0",
+    "Core_4_L0",
+    "Core_5_L0",
+    "Core_6_L0",
+    "Core_7_L0",
+    "FILL_0_L0"
+  ],
+  "active_core_names": [
+    "Core_0_L0",
+    "Core_1_L0",
+    "Core_2_L0",
+    "Core_3_L0",
+    "Core_4_L0",
+    "Core_5_L0",
+    "Core_6_L0",
+    "Core_7_L0"
+  ],
+  "core_types": {
+    "Core_0_L0": "Big",
+    "Core_1_L0": "Big",
+    "Core_2_L0": "Little",
+    "Core_3_L0": "Little",
+    "Core_4_L0": "Little",
+    "Core_5_L0": "Little",
+    "Core_6_L0": "Little",
+    "Core_7_L0": "Little"
+  },
+  "workload_a": {
+    "path": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/simulations/style2_fp004/workload_a_constant/style2_fp004_a_constant.ptrace",
+    "sha256": "e46e7240fd338f101ed8e41420904e9039d55a5a55d7ffcabdb21c66b5b0454a",
+    "rows": 200,
+    "cols": 9
+  },
+  "workload_b": {
+    "path": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/simulations/style2_fp004/workload_b_dynamic/style2_fp004_b_dynamic.ptrace",
+    "sha256": "63592e75a9b4538d47a6ee025f2634ca451f3d7b89a69653695e163338385522",
+    "rows": 200,
+    "cols": 9
+  },
+  "workload_c": {
+    "path": "/home/pardhu/temperature_project/stage_c/transient/full_floorplan_expansion/simulations/style2_fp004/workload_c_validation/style2_fp004_c_validation.ptrace",
+    "sha256": "1ea1c73ed70f8a04b07b79006c1e965e63c1ef7c8c29e40f3f08d0cf4b8837c7",
+    "seed": 20261208,
+    "rows": 200,
+    "cols": 9,
+    "distinct_active_power_vectors": 61,
+    "num_chip_transitions": 60,
+    "total_chip_power_min_w": 55.05,
+    "total_chip_power_max_w": 80.36,
+    "total_chip_power_mean_w": 70.54010000000001,
+    "per_core_schedules": {
+      "Core_0_L0": [
+        {
+          "start_row": 1,
+          "end_row": 20,
+          "power_w": 10.3
+        },
+        {
+          "start_row": 21,
+          "end_row": 28,
+          "power_w": 18.84
+        },
+        {
+          "start_row": 29,
+          "end_row": 50,
+          "power_w": 10.66
+        },
+        {
+          "start_row": 51,
+          "end_row": 79,
+          "power_w": 14.85
+        },
+        {
+          "start_row": 80,
+          "end_row": 90,
+          "power_w": 19.0
+        },
+        {
+          "start_row": 91,
+          "end_row": 110,
+          "power_w": 11.08
+        },
+        {
+          "start_row": 111,
+          "end_row": 122,
+          "power_w": 18.93
+        },
+        {
+          "start_row": 123,
+          "end_row": 157,
+          "power_w": 15.72
+        },
+        {
+          "start_row": 158,
+          "end_row": 179,
+          "power_w": 10.71
+        },
+        {
+          "start_row": 180,
+          "end_row": 188,
+          "power_w": 17.64
+        },
+        {
+          "start_row": 189,
+          "end_row": 200,
+          "power_w": 10.86
+        }
+      ],
+      "Core_1_L0": [
+        {
+          "start_row": 1,
+          "end_row": 13,
+          "power_w": 17.73
+        },
+        {
+          "start_row": 14,
+          "end_row": 36,
+          "power_w": 10.13
+        },
+        {
+          "start_row": 37,
+          "end_row": 49,
+          "power_w": 18.98
+        },
+        {
+          "start_row": 50,
+          "end_row": 87,
+          "power_w": 13.47
+        },
+        {
+          "start_row": 88,
+          "end_row": 101,
+          "power_w": 10.05
+        },
+        {
+          "start_row": 102,
+          "end_row": 114,
+          "power_w": 18.04
+        },
+        {
+          "start_row": 115,
+          "end_row": 128,
+          "power_w": 11.49
+        },
+        {
+          "start_row": 129,
+          "end_row": 157,
+          "power_w": 15.56
+        },
+        {
+          "start_row": 158,
+          "end_row": 165,
+          "power_w": 18.53
+        },
+        {
+          "start_row": 166,
+          "end_row": 180,
+          "power_w": 10.01
+        },
+        {
+          "start_row": 181,
+          "end_row": 192,
+          "power_w": 19.12
+        },
+        {
+          "start_row": 193,
+          "end_row": 200,
+          "power_w": 14.23
+        }
+      ],
+      "Core_2_L0": [
+        {
+          "start_row": 1,
+          "end_row": 12,
+          "power_w": 9.97
+        },
+        {
+          "start_row": 13,
+          "end_row": 26,
+          "power_w": 5.34
+        },
+        {
+          "start_row": 27,
+          "end_row": 65,
+          "power_w": 7.63
+        },
+        {
+          "start_row": 66,
+          "end_row": 73,
+          "power_w": 9.54
+        },
+        {
+          "start_row": 74,
+          "end_row": 96,
+          "power_w": 5.28
+        },
+        {
+          "start_row": 97,
+          "end_row": 107,
+          "power_w": 8.89
+        },
+        {
+          "start_row": 108,
+          "end_row": 146,
+          "power_w": 6.83
+        },
+        {
+          "start_row": 147,
+          "end_row": 164,
+          "power_w": 5.24
+        },
+        {
+          "start_row": 165,
+          "end_row": 178,
+          "power_w": 9.49
+        },
+        {
+          "start_row": 179,
+          "end_row": 200,
+          "power_w": 5.2
+        }
+      ],
+      "Core_3_L0": [
+        {
+          "start_row": 1,
+          "end_row": 21,
+          "power_w": 5.43
+        },
+        {
+          "start_row": 22,
+          "end_row": 34,
+          "power_w": 8.98
+        },
+        {
+          "start_row": 35,
+          "end_row": 69,
+          "power_w": 7.57
+        },
+        {
+          "start_row": 70,
+          "end_row": 89,
+          "power_w": 5.66
+        },
+        {
+          "start_row": 90,
+          "end_row": 104,
+          "power_w": 9.51
+        },
+        {
+          "start_row": 105,
+          "end_row": 120,
+          "power_w": 5.69
+        },
+        {
+          "start_row": 121,
+          "end_row": 156,
+          "power_w": 7.81
+        },
+        {
+          "start_row": 157,
+          "end_row": 166,
+          "power_w": 9.61
+        },
+        {
+          "start_row": 167,
+          "end_row": 180,
+          "power_w": 5.85
+        },
+        {
+          "start_row": 181,
+          "end_row": 191,
+          "power_w": 8.91
+        },
+        {
+          "start_row": 192,
+          "end_row": 200,
+          "power_w": 6.77
+        }
+      ],
+      "Core_4_L0": [
+        {
+          "start_row": 1,
+          "end_row": 17,
+          "power_w": 5.05
+        },
+        {
+          "start_row": 18,
+          "end_row": 50,
+          "power_w": 6.63
+        },
+        {
+          "start_row": 51,
+          "end_row": 61,
+          "power_w": 8.89
+        },
+        {
+          "start_row": 62,
+          "end_row": 77,
+          "power_w": 5.83
+        },
+        {
+          "start_row": 78,
+          "end_row": 86,
+          "power_w": 9.89
+        },
+        {
+          "start_row": 87,
+          "end_row": 128,
+          "power_w": 6.82
+        },
+        {
+          "start_row": 129,
+          "end_row": 142,
+          "power_w": 5.13
+        },
+        {
+          "start_row": 143,
+          "end_row": 156,
+          "power_w": 9.42
+        },
+        {
+          "start_row": 157,
+          "end_row": 175,
+          "power_w": 5.13
+        },
+        {
+          "start_row": 176,
+          "end_row": 200,
+          "power_w": 6.88
+        }
+      ],
+      "Core_5_L0": [
+        {
+          "start_row": 1,
+          "end_row": 9,
+          "power_w": 9.66
+        },
+        {
+          "start_row": 10,
+          "end_row": 45,
+          "power_w": 7.99
+        },
+        {
+          "start_row": 46,
+          "end_row": 61,
+          "power_w": 5.04
+        },
+        {
+          "start_row": 62,
+          "end_row": 76,
+          "power_w": 9.12
+        },
+        {
+          "start_row": 77,
+          "end_row": 91,
+          "power_w": 5.46
+        },
+        {
+          "start_row": 92,
+          "end_row": 126,
+          "power_w": 6.76
+        },
+        {
+          "start_row": 127,
+          "end_row": 136,
+          "power_w": 8.93
+        },
+        {
+          "start_row": 137,
+          "end_row": 156,
+          "power_w": 5.27
+        },
+        {
+          "start_row": 157,
+          "end_row": 164,
+          "power_w": 9.04
+        },
+        {
+          "start_row": 165,
+          "end_row": 200,
+          "power_w": 7.64
+        }
+      ],
+      "Core_6_L0": [
+        {
+          "start_row": 1,
+          "end_row": 17,
+          "power_w": 5.09
+        },
+        {
+          "start_row": 18,
+          "end_row": 27,
+          "power_w": 9.83
+        },
+        {
+          "start_row": 28,
+          "end_row": 46,
+          "power_w": 5.54
+        },
+        {
+          "start_row": 47,
+          "end_row": 76,
+          "power_w": 7.56
+        },
+        {
+          "start_row": 77,
+          "end_row": 88,
+          "power_w": 9.53
+        },
+        {
+          "start_row": 89,
+          "end_row": 110,
+          "power_w": 5.85
+        },
+        {
+          "start_row": 111,
+          "end_row": 123,
+          "power_w": 9.79
+        },
+        {
+          "start_row": 124,
+          "end_row": 157,
+          "power_w": 6.87
+        },
+        {
+          "start_row": 158,
+          "end_row": 174,
+          "power_w": 5.4
+        },
+        {
+          "start_row": 175,
+          "end_row": 189,
+          "power_w": 9.38
+        },
+        {
+          "start_row": 190,
+          "end_row": 200,
+          "power_w": 5.62
+        }
+      ],
+      "Core_7_L0": [
+        {
+          "start_row": 1,
+          "end_row": 8,
+          "power_w": 8.82
+        },
+        {
+          "start_row": 9,
+          "end_row": 22,
+          "power_w": 5.72
+        },
+        {
+          "start_row": 23,
+          "end_row": 33,
+          "power_w": 9.48
+        },
+        {
+          "start_row": 34,
+          "end_row": 71,
+          "power_w": 6.83
+        },
+        {
+          "start_row": 72,
+          "end_row": 91,
+          "power_w": 5.01
+        },
+        {
+          "start_row": 92,
+          "end_row": 107,
+          "power_w": 9.6
+        },
+        {
+          "start_row": 108,
+          "end_row": 123,
+          "power_w": 5.8
+        },
+        {
+          "start_row": 124,
+          "end_row": 164,
+          "power_w": 7.79
+        },
+        {
+          "start_row": 165,
+          "end_row": 179,
+          "power_w": 9.09
+        },
+        {
+          "start_row": 180,
+          "end_row": 200,
+          "power_w": 5.59
+        }
+      ]
+    }
+  }
+}

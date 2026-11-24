@@ -1,0 +1,216 @@
+{
+  "model_type": "one_speed_discrete_transient_8core",
+  "equation": "T[k+1] = T[k] + alpha * (T_ss(P[k]) - T[k]), where T_ss(P[k]) = 45.0 + R @ P[k]",
+  "dt_seconds": 0.01,
+  "ambient_temp_c": 45.0,
+  "core_names": [
+    "Core_0_L0",
+    "Core_1_L0",
+    "Core_2_L0",
+    "Core_3_L0",
+    "Core_4_L0",
+    "Core_5_L0",
+    "Core_6_L0",
+    "Core_7_L0"
+  ],
+  "tau_seconds": [
+    8.787856754448027,
+    8.750712039299522,
+    5.795243989554635,
+    5.312731027203302,
+    5.770074000961855,
+    5.469840170959003,
+    5.0160574692861175,
+    5.471278653684811
+  ],
+  "alpha": [
+    0.001137286686318087,
+    0.0011421114430761215,
+    0.001724064977071803,
+    0.0018805007246826817,
+    0.0017315791100737912,
+    0.0018265368312129207,
+    0.001991611677907195,
+    0.0018260570455074226
+  ],
+  "per_core_parameters": {
+    "Core_0_L0": {
+      "tau_seconds": 8.787856754448027,
+      "alpha": 0.001137286686318087
+    },
+    "Core_1_L0": {
+      "tau_seconds": 8.750712039299522,
+      "alpha": 0.0011421114430761215
+    },
+    "Core_2_L0": {
+      "tau_seconds": 5.795243989554635,
+      "alpha": 0.001724064977071803
+    },
+    "Core_3_L0": {
+      "tau_seconds": 5.312731027203302,
+      "alpha": 0.0018805007246826817
+    },
+    "Core_4_L0": {
+      "tau_seconds": 5.770074000961855,
+      "alpha": 0.0017315791100737912
+    },
+    "Core_5_L0": {
+      "tau_seconds": 5.469840170959003,
+      "alpha": 0.0018265368312129207
+    },
+    "Core_6_L0": {
+      "tau_seconds": 5.0160574692861175,
+      "alpha": 0.001991611677907195
+    },
+    "Core_7_L0": {
+      "tau_seconds": 5.471278653684811,
+      "alpha": 0.0018260570455074226
+    }
+  },
+  "strategy": "Case 1 Final (A then B: Fit on C-01A, then refine on C-01B only)",
+  "step1_optimization": {
+    "optimizer": "L-BFGS-B",
+    "gradient_mode": "exact_analytical",
+    "success": true,
+    "status": 0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "nit": 18,
+    "nfev": 32,
+    "final_objective": 65.70770728544174,
+    "max_grad_abs": 8.573795544734554e-06,
+    "init_tau_seconds": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tau_bounds_seconds": [
+      0.0001,
+      10000.0
+    ],
+    "calibration_time_ms": 25.592701
+  },
+  "step2_optimization": {
+    "optimizer": "L-BFGS-B",
+    "gradient_mode": "exact_analytical",
+    "success": true,
+    "status": 0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "nit": 9,
+    "nfev": 12,
+    "final_objective": 58.742112909021905,
+    "max_grad_abs": 4.715096407200589e-06,
+    "init_tau_seconds": [
+      8.209286670724275,
+      8.134486571123613,
+      6.422935401001855,
+      5.886860458820553,
+      6.3795579190312095,
+      6.0992653610221765,
+      5.594736804027014,
+      6.09234957683337
+    ],
+    "tau_bounds_seconds": [
+      0.0001,
+      10000.0
+    ],
+    "calibration_time_ms": 13.524152
+  },
+  "total_calibration_time_ms": 39.116853000000006,
+  "evaluation": {
+    "c01a_metrics": {
+      "mse_loss_c2": 68.39333011417042,
+      "rmse_c": 8.270026004443421,
+      "mae_c": 6.983059159529056,
+      "max_error_c": 17.508234883833488,
+      "per_core_rmse_c": [
+        6.046532877632948,
+        6.15366951628616,
+        8.270718871731047,
+        9.126528494496052,
+        8.301686447985954,
+        8.859220730397134,
+        9.767952865638335,
+        8.843270126228031
+      ],
+      "per_core_mae_c": [
+        5.049719196265411,
+        5.127016743030894,
+        7.113516003699606,
+        7.843581125626022,
+        7.14233232349515,
+        7.608391730125479,
+        8.382146437203629,
+        7.597769716786271
+      ],
+      "per_core_max_error_c": [
+        10.6544790691471,
+        10.897122667391763,
+        14.524957512059956,
+        16.077697153460427,
+        14.516085275711262,
+        15.833388644860328,
+        17.508234883833488,
+        15.713211429927902
+      ]
+    },
+    "c01b_metrics": {
+      "mse_loss_c2": 58.742112909021905,
+      "rmse_c": 7.664340344023215,
+      "mae_c": 6.559169923553029,
+      "max_error_c": 17.768072868640637,
+      "per_core_rmse_c": [
+        4.842026364201149,
+        4.904709914242133,
+        7.80214263634438,
+        8.614520069733794,
+        7.820949259146977,
+        8.390623873052233,
+        9.260080182371137,
+        8.368585160638188
+      ],
+      "per_core_mae_c": [
+        4.201820390559982,
+        4.253499060467652,
+        6.824178330853486,
+        7.552573729401806,
+        6.842485714021349,
+        7.345475706963537,
+        8.125958820775539,
+        7.32736763538087
+      ],
+      "per_core_max_error_c": [
+        8.899752931656145,
+        9.083937531624564,
+        14.788287484204659,
+        16.29280987887192,
+        14.757647201720822,
+        16.126571807500262,
+        17.768072868640637,
+        16.03774473206976
+      ]
+    },
+    "combined_loss_c2": 63.56772151159616,
+    "combined_rmse_c": 7.972936818487662
+  },
+  "inference_benchmark": {
+    "full_200_steps_median_us": 165.28300000000002,
+    "full_200_steps_mean_us": 185.3109305,
+    "full_per_step_median_us": 0.8264150000000001,
+    "recurrence_only_200_steps_median_us": 157.111,
+    "recurrence_only_200_steps_mean_us": 173.6311315,
+    "benchmark_runs": 2000
+  },
+  "provenance": {
+    "r_matrix_path": "/home/pardhu/temperature_project/dataset/Sample_dataset/2D_floorplans/Style_1/fp_001/generated_samples/thermal_matrix_fp001.csv",
+    "r_matrix_sha256": "a093aba2fea1617e406453ed6d9fff1366fa03de9e7cc7570486c640e2fa68cb",
+    "c01a_ptrace_sha256": "b480b39902c4e0aefae7a920579cc2f3b0536fed889a7ab2766c8f446db7c53c",
+    "c01a_ttrace_sha256": "c61847f1122bad78c1b1ae35aa6b1f24833aa544f61b13583b776c06713e3077",
+    "c01b_ptrace_sha256": "ac76e6770622478f33c920b60af36664c4a4f4cd254c3241948fe735d751f5cc",
+    "c01b_ttrace_sha256": "016c9215e9eae0e580cce0594219698922eded51f6f3ebc51c6e66cdce843aac"
+  }
+}

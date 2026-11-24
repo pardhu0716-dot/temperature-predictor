@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500" style="background:#0f172a;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+<text x="520.0" y="36" text-anchor="middle" fill="#f8fafc" font-size="21" font-weight="700">Plot 9 — 200-Step Trajectory Inference Latency Comparison (Median µs, 2,000 Runs)</text>
+<text x="520.0" y="62" text-anchor="middle" fill="#94a3b8" font-size="13">Pure Predictor Inference Time Only (File I/O &amp; Plotting Excluded) — Sub-Millisecond Across All 3 Floorplans</text>
+<rect x="360" y="76" width="16" height="16" fill="#38bdf8" rx="3"/><text x="384" y="89" fill="#e2e8f0" font-size="13" font-weight="600">One-Speed Median (µs)</text>
+<rect x="590" y="76" width="16" height="16" fill="#22c55e" rx="3"/><text x="614" y="89" fill="#e2e8f0" font-size="13" font-weight="600">Two-Speed Median (µs)</text>
+<rect x="85.0" y="110.0" width="900.0" height="320.0" fill="#1e293b" stroke="#334155" stroke-width="1.2" rx="6"/>
+<line x1="85.0" y1="430.0" x2="985.0" y2="430.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="434.0" text-anchor="end" fill="#94a3b8" font-size="11">0 µs</text>
+<line x1="85.0" y1="384.3" x2="985.0" y2="384.3" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="388.3" text-anchor="end" fill="#94a3b8" font-size="11">100 µs</text>
+<line x1="85.0" y1="338.6" x2="985.0" y2="338.6" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="342.6" text-anchor="end" fill="#94a3b8" font-size="11">200 µs</text>
+<line x1="85.0" y1="292.9" x2="985.0" y2="292.9" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="296.9" text-anchor="end" fill="#94a3b8" font-size="11">300 µs</text>
+<line x1="85.0" y1="247.1" x2="985.0" y2="247.1" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="251.1" text-anchor="end" fill="#94a3b8" font-size="11">400 µs</text>
+<line x1="85.0" y1="201.4" x2="985.0" y2="201.4" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="205.4" text-anchor="end" fill="#94a3b8" font-size="11">500 µs</text>
+<line x1="85.0" y1="155.7" x2="985.0" y2="155.7" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="159.7" text-anchor="end" fill="#94a3b8" font-size="11">600 µs</text>
+<line x1="85.0" y1="110.0" x2="985.0" y2="110.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="114.0" text-anchor="end" fill="#94a3b8" font-size="11">700 µs</text>
+<rect x="152.0" y="358.1" width="74.0" height="71.9" fill="#38bdf8" rx="4"/>
+<text x="189.0" y="350.1" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">157.3 µs</text>
+<rect x="244.0" y="246.8" width="74.0" height="183.2" fill="#22c55e" rx="4"/>
+<text x="281.0" y="238.8" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">400.8 µs</text>
+<text x="235.0" y="454.0" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Style_2/fp_003</text>
+<rect x="452.0" y="352.9" width="74.0" height="77.1" fill="#38bdf8" rx="4"/>
+<text x="489.0" y="344.9" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">168.6 µs</text>
+<rect x="544.0" y="253.4" width="74.0" height="176.6" fill="#22c55e" rx="4"/>
+<text x="581.0" y="245.4" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">386.3 µs</text>
+<text x="535.0" y="454.0" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Style_3/fp_001</text>
+<rect x="752.0" y="357.7" width="74.0" height="72.3" fill="#38bdf8" rx="4"/>
+<text x="789.0" y="349.7" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">158.1 µs</text>
+<rect x="844.0" y="254.0" width="74.0" height="176.0" fill="#22c55e" rx="4"/>
+<text x="881.0" y="246.0" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">385.1 µs</text>
+<text x="835.0" y="454.0" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Style_4/fp_007</text>
+</svg>

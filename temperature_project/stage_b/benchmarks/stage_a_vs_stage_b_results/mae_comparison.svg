@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1146" height="500" viewBox="0 0 1146 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="85" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Stage A vs Stage B — Per-Floorplan MAE (°C) on Original 23 Stage A Floorplans</text>
+<text x="85" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Overall MAE: Stage A = 0.002598 °C (in-distribution) | Stage B = 1.4915 °C (unseen OOD layouts) across 460 HotSpot validation workloads</text>
+<rect x="85" y="58" width="12" height="12" rx="2" fill="#2563eb"/>
+<text x="103" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1e293b">Stage A (Calibrated 8x8 Matrix)</text>
+<rect x="342" y="58" width="12" height="12" rx="2" fill="#ea580c"/>
+<text x="360" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1e293b">Stage B (Frozen Lasso, OOD)</text>
+<line x1="85" y1="385.0" x2="1111" y2="385.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="389.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.00</text>
+<line x1="85" y1="325.0" x2="1111" y2="325.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="329.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.67</text>
+<line x1="85" y1="265.0" x2="1111" y2="265.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="269.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">1.35</text>
+<line x1="85" y1="205.0" x2="1111" y2="205.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="209.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">2.02</text>
+<line x1="85" y1="145.0" x2="1111" y2="145.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="149.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">2.69</text>
+<line x1="85" y1="85.0" x2="1111" y2="85.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="89.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">3.36</text>
+<line x1="85" y1="85" x2="85" y2="385" stroke="#334155" stroke-width="1.5"/>
+<line x1="85" y1="385" x2="1111" y2="385" stroke="#334155" stroke-width="1.5"/>
+<text x="20" y="235.0" transform="rotate(-90 20 235.0)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1e293b">MAE (°C)</text>
+<rect x="89.4" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_1/fp_001: 0.002655</title></rect>
+<rect x="108.3" y="251.6" width="17.0" height="133.4" rx="2" fill="#ea580c"><title>Style_1/fp_001: 1.495469</title></rect>
+<text x="107.3" y="399" transform="rotate(-45 107.3 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_1/fp_001</text>
+<rect x="134.0" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_1/fp_002: 0.002478</title></rect>
+<rect x="152.9" y="271.6" width="17.0" height="113.4" rx="2" fill="#ea580c"><title>Style_1/fp_002: 1.271685</title></rect>
+<text x="151.9" y="399" transform="rotate(-45 151.9 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_1/fp_002</text>
+<rect x="178.6" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_1/fp_003: 0.002640</title></rect>
+<rect x="197.5" y="226.8" width="17.0" height="158.2" rx="2" fill="#ea580c"><title>Style_1/fp_003: 1.773722</title></rect>
+<text x="196.5" y="399" transform="rotate(-45 196.5 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_1/fp_003</text>
+<rect x="223.2" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_2/fp_001: 0.002569</title></rect>
+<rect x="242.1" y="228.5" width="17.0" height="156.5" rx="2" fill="#ea580c"><title>Style_2/fp_001: 1.755068</title></rect>
+<text x="241.1" y="399" transform="rotate(-45 241.1 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_2/fp_001</text>
+<rect x="267.8" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_2/fp_002: 0.002690</title></rect>
+<rect x="286.7" y="242.6" width="17.0" height="142.4" rx="2" fill="#ea580c"><title>Style_2/fp_002: 1.597211</title></rect>
+<text x="285.7" y="399" transform="rotate(-45 285.7 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_2/fp_002</text>
+<rect x="312.4" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_2/fp_003: 0.002665</title></rect>
+<rect x="331.3" y="117.1" width="17.0" height="267.9" rx="2" fill="#ea580c"><title>Style_2/fp_003: 3.003803</title></rect>
+<text x="330.3" y="399" transform="rotate(-45 330.3 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_2/fp_003</text>
+<rect x="357.0" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_2/fp_004: 0.002701</title></rect>
+<rect x="376.0" y="257.2" width="17.0" height="127.8" rx="2" fill="#ea580c"><title>Style_2/fp_004: 1.432627</title></rect>
+<text x="375.0" y="399" transform="rotate(-45 375.0 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_2/fp_004</text>
+<rect x="401.6" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_2/fp_005: 0.002496</title></rect>
+<rect x="420.6" y="224.3" width="17.0" height="160.7" rx="2" fill="#ea580c"><title>Style_2/fp_005: 1.801827</title></rect>
+<text x="419.6" y="399" transform="rotate(-45 419.6 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_2/fp_005</text>
+<rect x="446.2" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_3/fp_001: 0.002682</title></rect>
+<rect x="465.2" y="249.8" width="17.0" height="135.2" rx="2" fill="#ea580c"><title>Style_3/fp_001: 1.515821</title></rect>
+<text x="464.2" y="399" transform="rotate(-45 464.2 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_3/fp_001</text>
+<rect x="490.8" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_3/fp_002: 0.002751</title></rect>
+<rect x="509.8" y="236.3" width="17.0" height="148.7" rx="2" fill="#ea580c"><title>Style_3/fp_002: 1.667726</title></rect>
+<text x="508.8" y="399" transform="rotate(-45 508.8 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_3/fp_002</text>
+<rect x="535.4" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_3/fp_003: 0.002611</title></rect>
+<rect x="554.4" y="221.2" width="17.0" height="163.8" rx="2" fill="#ea580c"><title>Style_3/fp_003: 1.836907</title></rect>
+<text x="553.4" y="399" transform="rotate(-45 553.4 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_3/fp_003</text>
+<rect x="580.0" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_3/fp_004: 0.002573</title></rect>
+<rect x="599.0" y="145.0" width="17.0" height="240.0" rx="2" fill="#ea580c"><title>Style_3/fp_004: 2.691439</title></rect>
+<text x="598.0" y="399" transform="rotate(-45 598.0 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_3/fp_004</text>
+<rect x="624.7" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_3/fp_005: 0.002585</title></rect>
+<rect x="643.6" y="184.6" width="17.0" height="200.4" rx="2" fill="#ea580c"><title>Style_3/fp_005: 2.247002</title></rect>
+<text x="642.6" y="399" transform="rotate(-45 642.6 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_3/fp_005</text>
+<rect x="669.3" y="384.7" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_001: 0.002838</title></rect>
+<rect x="688.2" y="314.8" width="17.0" height="70.2" rx="2" fill="#ea580c"><title>Style_4/fp_001: 0.786987</title></rect>
+<text x="687.2" y="399" transform="rotate(-45 687.2 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_001</text>
+<rect x="713.9" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_002: 0.002616</title></rect>
+<rect x="732.8" y="266.5" width="17.0" height="118.5" rx="2" fill="#ea580c"><title>Style_4/fp_002: 1.328776</title></rect>
+<text x="731.8" y="399" transform="rotate(-45 731.8 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_002</text>
+<rect x="758.5" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_003: 0.002682</title></rect>
+<rect x="777.4" y="296.8" width="17.0" height="88.2" rx="2" fill="#ea580c"><title>Style_4/fp_003: 0.988923</title></rect>
+<text x="776.4" y="399" transform="rotate(-45 776.4 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_003</text>
+<rect x="803.1" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_004: 0.002440</title></rect>
+<rect x="822.0" y="250.3" width="17.0" height="134.7" rx="2" fill="#ea580c"><title>Style_4/fp_004: 1.511106</title></rect>
+<text x="821.0" y="399" transform="rotate(-45 821.0 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_004</text>
+<rect x="847.7" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_005: 0.002539</title></rect>
+<rect x="866.7" y="278.4" width="17.0" height="106.6" rx="2" fill="#ea580c"><title>Style_4/fp_005: 1.195169</title></rect>
+<text x="865.7" y="399" transform="rotate(-45 865.7 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_005</text>
+<rect x="892.3" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_006: 0.002530</title></rect>
+<rect x="911.3" y="309.0" width="17.0" height="76.0" rx="2" fill="#ea580c"><title>Style_4/fp_006: 0.852371</title></rect>
+<text x="910.3" y="399" transform="rotate(-45 910.3 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_006</text>
+<rect x="936.9" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_007: 0.002430</title></rect>
+<rect x="955.9" y="304.2" width="17.0" height="80.8" rx="2" fill="#ea580c"><title>Style_4/fp_007: 0.905977</title></rect>
+<text x="954.9" y="399" transform="rotate(-45 954.9 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_007</text>
+<rect x="981.5" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_008: 0.002412</title></rect>
+<rect x="1000.5" y="293.5" width="17.0" height="91.5" rx="2" fill="#ea580c"><title>Style_4/fp_008: 1.026466</title></rect>
+<text x="999.5" y="399" transform="rotate(-45 999.5 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_008</text>
+<rect x="1026.1" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_009: 0.002569</title></rect>
+<rect x="1045.1" y="328.6" width="17.0" height="56.4" rx="2" fill="#ea580c"><title>Style_4/fp_009: 0.632494</title></rect>
+<text x="1044.1" y="399" transform="rotate(-45 1044.1 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_009</text>
+<rect x="1070.7" y="384.8" width="17.0" height="1.0" rx="2" fill="#2563eb"><title>Style_4/fp_010: 0.002599</title></rect>
+<rect x="1089.7" y="297.1" width="17.0" height="87.9" rx="2" fill="#ea580c"><title>Style_4/fp_010: 0.985218</title></rect>
+<text x="1088.7" y="399" transform="rotate(-45 1088.7 399)" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#334155">Style_4/fp_010</text>
+</svg>

@@ -104,46 +104,48 @@ def serialized_size_bytes(obj: object) -> int:
 
 
 def fit_shared_model(
-    X_tr: np.ndarray,
-    y_tr: np.ndarray,
-    X_va: np.ndarray,
-    y_va: np.ndarray,
+    X_train: np.ndarray,
+    y_train: np.ndarray,
+    X_val: np.ndarray,
+    y_val: np.ndarray,
     kind: str,
     params: Dict[str, Any],
     seed: int = 42,
 ) -> Tuple[object, StandardScaler, float, float, Dict[str, float], Dict[str, float], bool]:
     """Fit a shared per-core model with training-only scaling and return train/val metrics."""
-    scaler = StandardScaler().fit(X_tr)
-    # Guard against any zero-variance feature
+    # Scale features on training data only
+    scaler = StandardScaler().fit(X_train)
     scale = np.where(scaler.scale_ == 0.0, 1.0, scaler.scale_)
-    X_tr_s = (X_tr - scaler.mean_) / scale
-    X_va_s = (X_va - scaler.mean_) / scale
+    X_train_scaled = (X_train - scaler.mean_) / scale
+    X_val_scaled = (X_val - scaler.mean_) / scale
 
-    y_tr_flat = y_tr.reshape(-1)
-    y_mean = float(np.mean(y_tr_flat))
-    y_scale = float(np.std(y_tr_flat))
-    y_tr_s = (y_tr_flat - y_mean) / y_scale
+    y_train_flat = y_train.reshape(-1)
+    y_mean = float(np.mean(y_train_flat))
+    y_scale = float(np.std(y_train_flat))
+    y_train_scaled = (y_train_flat - y_mean) / y_scale
 
+    # Train model
     converged = True
     with warnings.catch_warnings(record=True) as caught:
         warnings.simplefilter("always", ConvergenceWarning)
         if kind == "ols":
-            est = LinearRegression(**params)
+            model = LinearRegression(**params)
         elif kind == "ridge":
-            est = Ridge(**params)
+            model = Ridge(**params)
         elif kind == "lasso":
-            est = Lasso(max_iter=30000, tol=1e-5, random_state=seed, **params)
+            model = Lasso(max_iter=30000, tol=1e-5, random_state=seed, **params)
         elif kind == "elastic_net":
-            est = ElasticNet(max_iter=30000, tol=1e-5, random_state=seed, **params)
+            model = ElasticNet(max_iter=30000, tol=1e-5, random_state=seed, **params)
         else:
             raise ValueError(f"Unknown model kind: {kind}")
-        est.fit(X_tr_s, y_tr_s)
+        model.fit(X_train_scaled, y_train_scaled)
         if any(issubclass(w.category, ConvergenceWarning) for w in caught):
             converged = False
 
-    pred_tr = (est.predict(X_tr_s) * y_scale + y_mean).reshape(-1, 8)
-    pred_va = (est.predict(X_va_s) * y_scale + y_mean).reshape(-1, 8)
-    return est, scaler, y_mean, y_scale, eval_metrics(y_tr, pred_tr), eval_metrics(y_va, pred_va), converged
+    # Evaluate model
+    y_pred_train = (model.predict(X_train_scaled) * y_scale + y_mean).reshape(-1, 8)
+    y_pred_val = (model.predict(X_val_scaled) * y_scale + y_mean).reshape(-1, 8)
+    return model, scaler, y_mean, y_scale, eval_metrics(y_train, y_pred_train), eval_metrics(y_val, y_pred_val), converged
 
 
 def save_csv(path: Path, rows: List[Dict[str, Any]]) -> None:

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" width="1040" height="520" style="background:#0f172a;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+<text x="520.0" y="38" text-anchor="middle" fill="#f8fafc" font-size="21" font-weight="700">Checkpoint 3 Training Combined (A+B) RMSE — Generalized One-Speed vs. Two-Speed</text>
+<text x="520.0" y="64" text-anchor="middle" fill="#94a3b8" font-size="13">Training Accuracy Only on Workloads A and B (Workload C Reserved for Checkpoint 4)</text>
+<rect x="330" y="78" width="16" height="16" fill="#ef4444" rx="3"/>
+<text x="354" y="91" fill="#e2e8f0" font-size="13" font-weight="600">One-Speed (Joint A+B Training)</text>
+<rect x="600" y="78" width="16" height="16" fill="#22c55e" rx="3"/>
+<text x="624" y="91" fill="#e2e8f0" font-size="13" font-weight="600">Two-Speed (Joint A+B Training)</text>
+<rect x="85.0" y="115.0" width="900.0" height="340.0" fill="#1e293b" stroke="#334155" stroke-width="1.2" rx="6"/>
+<line x1="85.0" y1="455.0" x2="985.0" y2="455.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="459.0" text-anchor="end" fill="#94a3b8" font-size="11.5">0°C</text>
+<line x1="85.0" y1="387.0" x2="985.0" y2="387.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="391.0" text-anchor="end" fill="#94a3b8" font-size="11.5">2°C</text>
+<line x1="85.0" y1="319.0" x2="985.0" y2="319.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="323.0" text-anchor="end" fill="#94a3b8" font-size="11.5">4°C</text>
+<line x1="85.0" y1="251.0" x2="985.0" y2="251.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="255.0" text-anchor="end" fill="#94a3b8" font-size="11.5">6°C</text>
+<line x1="85.0" y1="183.0" x2="985.0" y2="183.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="187.0" text-anchor="end" fill="#94a3b8" font-size="11.5">8°C</text>
+<line x1="85.0" y1="115.0" x2="985.0" y2="115.0" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="75.0" y="119.0" text-anchor="end" fill="#94a3b8" font-size="11.5">10°C</text>
+<rect x="154.0" y="166.2" width="72.0" height="288.8" fill="#ef4444" rx="4"/>
+<text x="190.0" y="158.2" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">8.4938°C</text>
+<rect x="244.0" y="429.7" width="72.0" height="25.3" fill="#22c55e" rx="4"/>
+<text x="280.0" y="421.7" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">0.7432°C</text>
+<text x="235.0" y="479.0" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Style_2/fp_003</text>
+<rect x="454.0" y="237.2" width="72.0" height="217.8" fill="#ef4444" rx="4"/>
+<text x="490.0" y="229.2" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">6.4072°C</text>
+<rect x="544.0" y="433.6" width="72.0" height="21.4" fill="#22c55e" rx="4"/>
+<text x="580.0" y="425.6" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">0.6290°C</text>
+<text x="535.0" y="479.0" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Style_3/fp_001</text>
+<rect x="754.0" y="243.9" width="72.0" height="211.1" fill="#ef4444" rx="4"/>
+<text x="790.0" y="235.9" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">6.2074°C</text>
+<rect x="844.0" y="433.7" width="72.0" height="21.3" fill="#22c55e" rx="4"/>
+<text x="880.0" y="425.7" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">0.6259°C</text>
+<text x="835.0" y="479.0" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700">Style_4/fp_007</text>
+</svg>

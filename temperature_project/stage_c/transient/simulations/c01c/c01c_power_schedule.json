@@ -1,0 +1,600 @@
+{
+  "experiment_id": "C-01C",
+  "description": "Unseen asynchronous per-core varying transient power workload (short 10-20 step bursts + 40-60 step holds)",
+  "generation_method": "Deterministic explicit per-core piecewise-constant schedule (no random seed needed)",
+  "ptrace_path": "/home/pardhu/temperature_project/stage_c/transient/simulations/c01c/c01c_unseen.ptrace",
+  "ptrace_sha256": "c963a0bc16c2a2886a3ab913feff86845ec94552ae75361b2558cea685bff96c",
+  "num_steps": 200,
+  "dt_seconds": 0.01,
+  "total_duration_seconds": 2.0,
+  "block_order": [
+    "Core_0_L0",
+    "Core_1_L0",
+    "Core_2_L0",
+    "Core_3_L0",
+    "Core_4_L0",
+    "Core_5_L0",
+    "Core_6_L0",
+    "Core_7_L0",
+    "FILL_0_L0",
+    "FILL_1_L0",
+    "FILL_2_L0"
+  ],
+  "distinct_8core_power_vectors": 27,
+  "chip_transition_rows_1based": [
+    11,
+    16,
+    21,
+    31,
+    41,
+    46,
+    51,
+    56,
+    61,
+    66,
+    71,
+    76,
+    81,
+    86,
+    101,
+    106,
+    116,
+    121,
+    126,
+    136,
+    141,
+    156,
+    161,
+    171,
+    176,
+    181
+  ],
+  "num_chip_transitions": 26,
+  "total_chip_power_w": {
+    "min": 56.300000000000004,
+    "max": 82.7,
+    "mean": 70.14,
+    "initial_step1": 75.4,
+    "final_step200": 72.3
+  },
+  "per_core_schedules": {
+    "Core_0_L0": [
+      {
+        "start_row": 1,
+        "end_row": 40,
+        "duration_steps": 40,
+        "time_interval_s": [
+          0.0,
+          0.4
+        ],
+        "power_w": 12.0
+      },
+      {
+        "start_row": 41,
+        "end_row": 55,
+        "duration_steps": 15,
+        "time_interval_s": [
+          0.4,
+          0.55
+        ],
+        "power_w": 19.5
+      },
+      {
+        "start_row": 56,
+        "end_row": 100,
+        "duration_steps": 45,
+        "time_interval_s": [
+          0.55,
+          1.0
+        ],
+        "power_w": 11.0
+      },
+      {
+        "start_row": 101,
+        "end_row": 120,
+        "duration_steps": 20,
+        "time_interval_s": [
+          1.0,
+          1.2
+        ],
+        "power_w": 18.0
+      },
+      {
+        "start_row": 121,
+        "end_row": 170,
+        "duration_steps": 50,
+        "time_interval_s": [
+          1.2,
+          1.7
+        ],
+        "power_w": 13.5
+      },
+      {
+        "start_row": 171,
+        "end_row": 200,
+        "duration_steps": 30,
+        "time_interval_s": [
+          1.7,
+          2.0
+        ],
+        "power_w": 16.5
+      }
+    ],
+    "Core_1_L0": [
+      {
+        "start_row": 1,
+        "end_row": 20,
+        "duration_steps": 20,
+        "time_interval_s": [
+          0.0,
+          0.2
+        ],
+        "power_w": 18.5
+      },
+      {
+        "start_row": 21,
+        "end_row": 70,
+        "duration_steps": 50,
+        "time_interval_s": [
+          0.2,
+          0.7
+        ],
+        "power_w": 11.5
+      },
+      {
+        "start_row": 71,
+        "end_row": 85,
+        "duration_steps": 15,
+        "time_interval_s": [
+          0.7,
+          0.85
+        ],
+        "power_w": 10.0
+      },
+      {
+        "start_row": 86,
+        "end_row": 140,
+        "duration_steps": 55,
+        "time_interval_s": [
+          0.85,
+          1.4
+        ],
+        "power_w": 19.0
+      },
+      {
+        "start_row": 141,
+        "end_row": 155,
+        "duration_steps": 15,
+        "time_interval_s": [
+          1.4,
+          1.55
+        ],
+        "power_w": 12.5
+      },
+      {
+        "start_row": 156,
+        "end_row": 200,
+        "duration_steps": 45,
+        "time_interval_s": [
+          1.55,
+          2.0
+        ],
+        "power_w": 14.5
+      }
+    ],
+    "Core_2_L0": [
+      {
+        "start_row": 1,
+        "end_row": 50,
+        "duration_steps": 50,
+        "time_interval_s": [
+          0.0,
+          0.5
+        ],
+        "power_w": 5.5
+      },
+      {
+        "start_row": 51,
+        "end_row": 60,
+        "duration_steps": 10,
+        "time_interval_s": [
+          0.5,
+          0.6
+        ],
+        "power_w": 9.8
+      },
+      {
+        "start_row": 61,
+        "end_row": 105,
+        "duration_steps": 45,
+        "time_interval_s": [
+          0.6,
+          1.05
+        ],
+        "power_w": 6.2
+      },
+      {
+        "start_row": 106,
+        "end_row": 120,
+        "duration_steps": 15,
+        "time_interval_s": [
+          1.05,
+          1.2
+        ],
+        "power_w": 9.2
+      },
+      {
+        "start_row": 121,
+        "end_row": 160,
+        "duration_steps": 40,
+        "time_interval_s": [
+          1.2,
+          1.6
+        ],
+        "power_w": 5.8
+      },
+      {
+        "start_row": 161,
+        "end_row": 200,
+        "duration_steps": 40,
+        "time_interval_s": [
+          1.6,
+          2.0
+        ],
+        "power_w": 8.4
+      }
+    ],
+    "Core_3_L0": [
+      {
+        "start_row": 1,
+        "end_row": 15,
+        "duration_steps": 15,
+        "time_interval_s": [
+          0.0,
+          0.15
+        ],
+        "power_w": 9.5
+      },
+      {
+        "start_row": 16,
+        "end_row": 60,
+        "duration_steps": 45,
+        "time_interval_s": [
+          0.15,
+          0.6
+        ],
+        "power_w": 5.2
+      },
+      {
+        "start_row": 61,
+        "end_row": 80,
+        "duration_steps": 20,
+        "time_interval_s": [
+          0.6,
+          0.8
+        ],
+        "power_w": 8.8
+      },
+      {
+        "start_row": 81,
+        "end_row": 140,
+        "duration_steps": 60,
+        "time_interval_s": [
+          0.8,
+          1.4
+        ],
+        "power_w": 6.0
+      },
+      {
+        "start_row": 141,
+        "end_row": 160,
+        "duration_steps": 20,
+        "time_interval_s": [
+          1.4,
+          1.6
+        ],
+        "power_w": 9.6
+      },
+      {
+        "start_row": 161,
+        "end_row": 200,
+        "duration_steps": 40,
+        "time_interval_s": [
+          1.6,
+          2.0
+        ],
+        "power_w": 7.0
+      }
+    ],
+    "Core_4_L0": [
+      {
+        "start_row": 1,
+        "end_row": 60,
+        "duration_steps": 60,
+        "time_interval_s": [
+          0.0,
+          0.6
+        ],
+        "power_w": 6.5
+      },
+      {
+        "start_row": 61,
+        "end_row": 75,
+        "duration_steps": 15,
+        "time_interval_s": [
+          0.6,
+          0.75
+        ],
+        "power_w": 9.9
+      },
+      {
+        "start_row": 76,
+        "end_row": 115,
+        "duration_steps": 40,
+        "time_interval_s": [
+          0.75,
+          1.15
+        ],
+        "power_w": 5.4
+      },
+      {
+        "start_row": 116,
+        "end_row": 125,
+        "duration_steps": 10,
+        "time_interval_s": [
+          1.15,
+          1.25
+        ],
+        "power_w": 9.4
+      },
+      {
+        "start_row": 126,
+        "end_row": 175,
+        "duration_steps": 50,
+        "time_interval_s": [
+          1.25,
+          1.75
+        ],
+        "power_w": 7.2
+      },
+      {
+        "start_row": 176,
+        "end_row": 200,
+        "duration_steps": 25,
+        "time_interval_s": [
+          1.75,
+          2.0
+        ],
+        "power_w": 5.6
+      }
+    ],
+    "Core_5_L0": [
+      {
+        "start_row": 1,
+        "end_row": 30,
+        "duration_steps": 30,
+        "time_interval_s": [
+          0.0,
+          0.3
+        ],
+        "power_w": 7.5
+      },
+      {
+        "start_row": 31,
+        "end_row": 50,
+        "duration_steps": 20,
+        "time_interval_s": [
+          0.3,
+          0.5
+        ],
+        "power_w": 9.7
+      },
+      {
+        "start_row": 51,
+        "end_row": 100,
+        "duration_steps": 50,
+        "time_interval_s": [
+          0.5,
+          1.0
+        ],
+        "power_w": 5.5
+      },
+      {
+        "start_row": 101,
+        "end_row": 115,
+        "duration_steps": 15,
+        "time_interval_s": [
+          1.0,
+          1.15
+        ],
+        "power_w": 5.0
+      },
+      {
+        "start_row": 116,
+        "end_row": 160,
+        "duration_steps": 45,
+        "time_interval_s": [
+          1.15,
+          1.6
+        ],
+        "power_w": 8.9
+      },
+      {
+        "start_row": 161,
+        "end_row": 200,
+        "duration_steps": 40,
+        "time_interval_s": [
+          1.6,
+          2.0
+        ],
+        "power_w": 6.4
+      }
+    ],
+    "Core_6_L0": [
+      {
+        "start_row": 1,
+        "end_row": 10,
+        "duration_steps": 10,
+        "time_interval_s": [
+          0.0,
+          0.1
+        ],
+        "power_w": 9.9
+      },
+      {
+        "start_row": 11,
+        "end_row": 60,
+        "duration_steps": 50,
+        "time_interval_s": [
+          0.1,
+          0.6
+        ],
+        "power_w": 5.8
+      },
+      {
+        "start_row": 61,
+        "end_row": 75,
+        "duration_steps": 15,
+        "time_interval_s": [
+          0.6,
+          0.75
+        ],
+        "power_w": 9.5
+      },
+      {
+        "start_row": 76,
+        "end_row": 120,
+        "duration_steps": 45,
+        "time_interval_s": [
+          0.75,
+          1.2
+        ],
+        "power_w": 6.6
+      },
+      {
+        "start_row": 121,
+        "end_row": 140,
+        "duration_steps": 20,
+        "time_interval_s": [
+          1.2,
+          1.4
+        ],
+        "power_w": 10.0
+      },
+      {
+        "start_row": 141,
+        "end_row": 200,
+        "duration_steps": 60,
+        "time_interval_s": [
+          1.4,
+          2.0
+        ],
+        "power_w": 5.3
+      }
+    ],
+    "Core_7_L0": [
+      {
+        "start_row": 1,
+        "end_row": 45,
+        "duration_steps": 45,
+        "time_interval_s": [
+          0.0,
+          0.45
+        ],
+        "power_w": 6.0
+      },
+      {
+        "start_row": 46,
+        "end_row": 65,
+        "duration_steps": 20,
+        "time_interval_s": [
+          0.45,
+          0.65
+        ],
+        "power_w": 9.3
+      },
+      {
+        "start_row": 66,
+        "end_row": 120,
+        "duration_steps": 55,
+        "time_interval_s": [
+          0.65,
+          1.2
+        ],
+        "power_w": 5.6
+      },
+      {
+        "start_row": 121,
+        "end_row": 135,
+        "duration_steps": 15,
+        "time_interval_s": [
+          1.2,
+          1.35
+        ],
+        "power_w": 9.7
+      },
+      {
+        "start_row": 136,
+        "end_row": 180,
+        "duration_steps": 45,
+        "time_interval_s": [
+          1.35,
+          1.8
+        ],
+        "power_w": 6.8
+      },
+      {
+        "start_row": 181,
+        "end_row": 200,
+        "duration_steps": 20,
+        "time_interval_s": [
+          1.8,
+          2.0
+        ],
+        "power_w": 8.6
+      }
+    ]
+  },
+  "per_core_power_summary_w": {
+    "Core_0_L0": {
+      "min": 11.0,
+      "max": 19.5,
+      "mean": 13.9875
+    },
+    "Core_1_L0": {
+      "min": 10.0,
+      "max": 19.0,
+      "mean": 14.9
+    },
+    "Core_2_L0": {
+      "min": 5.5,
+      "max": 9.8,
+      "mean": 6.79
+    },
+    "Core_3_L0": {
+      "min": 5.2,
+      "max": 9.6,
+      "mean": 6.9225
+    },
+    "Core_4_L0": {
+      "min": 5.4,
+      "max": 9.9,
+      "mean": 6.7425
+    },
+    "Core_5_L0": {
+      "min": 5.0,
+      "max": 9.7,
+      "mean": 7.127500000000001
+    },
+    "Core_6_L0": {
+      "min": 5.3,
+      "max": 10.0,
+      "mean": 6.732499999999999
+    },
+    "Core_7_L0": {
+      "min": 5.6,
+      "max": 9.7,
+      "mean": 6.937499999999999
+    }
+  }
+}
